@@ -12,9 +12,14 @@ diagrams and such
 # Initial Kinetics Data
 The first image in the abstract is a screenshot from project 1 detailing the main and side reactions present in this process. Additionally, the enthalpy of the reaction is included. It should be noted that all of these values are negative. 
 Primary reaction:
-![](https://github.com/akullmanUW/TeamA6/blob/master/thermodata1.PNG) <br>
+
+![](https://github.com/akullmanUW/TeamA6/blob/master/thermodata1.png)
+
 Secondary reaction:
-![](https://github.com/akullmanUW/TeamA6/blob/master/thermodata2.PNG) <br>
+
+![](https://github.com/akullmanUW/TeamA6/blob/master/thermodata2.png)
+
+Where the units of the activation energy are kJ/kmol, the units of pressure are kPa, and the temperature is in Kelvin
 
 # Thermodynamics Package
 Our group has decided to use the SRK method. This method is an incredibly common for mixtures with super critical components and hydrocarbons. The only time that this method shouldn't be used is when HCl is formed. The chlorine halogen can be dangerous and difficult to work with so it will be a point of focus during our analysis. This decision was ultimately motivated by ASPEN's method assistant tool. SRK is also recommended by the allyl chloride patent literature 
