@@ -3,7 +3,6 @@ words and such
 # Block-flow Diagram
 diagrams and such
 
-![test](HW1_2-1.jpeg)
 # Initial Kinetics Data
 
 
