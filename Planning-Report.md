@@ -2,7 +2,7 @@
 words and such
 # Block-flow Diagram
 diagrams and such
-![test](https://uw-cheme485.github.io/writing_guidelines.html)
+![test](HW1_2-1.jpeg)
 # Initial Kinetics Data
 
 
