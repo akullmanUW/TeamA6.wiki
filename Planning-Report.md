@@ -2,7 +2,7 @@
 words and such
 # Block-flow Diagram
 diagrams and such
-![test](HW1_2-1.jpeg)
+![test](HW1_2-1.JPEG)
 # Initial Kinetics Data
 
 
