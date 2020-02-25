@@ -11,11 +11,12 @@ diagrams and such
 
 # Initial Kinetics Data
 The first image in the abstract is a screenshot from project 1 detailing the main and side reactions present in this process. Additionally, the enthalpy of the reaction is included. It should be noted that all of these values are negative. 
-Primary reaction:
+
+Side reactions:
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/thermodata1.png)
 
-Secondary reaction:
+Primary reaction:
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/thermodata2.png)
 
