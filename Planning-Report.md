@@ -26,3 +26,4 @@ Where the units of the activation energy are kJ/kmol, the units of pressure are 
 Our group has decided to use the SRK method. This method is an incredibly common for mixtures with super critical components and hydrocarbons. The only time that this method shouldn't be used is when HCl is formed. The chlorine halogen can be dangerous and difficult to work with so it will be a point of focus during our analysis. This decision was ultimately motivated by ASPEN's method assistant tool. SRK is also recommended by the allyl chloride patent literature 
 
 # Order of Magnitude Cost Estimate
+From Turton Table 8.4, Prices of the product and feed are: Allyl Chloride $1.80/kg, Propylene $0.981/kg, allyl chloride also has higher molar mass. The process has the potential to be profitable on a fundamental level. 
