@@ -13,6 +13,8 @@ Screenshot of reactor equipment table
 ### E-611
 ### E-612
 ### E-613
+Area: 18.51 m<sup>2</sup>
 ### E-614
 ### E-615
-##Refrigeration Loop
+
+## Refrigeration Loop
