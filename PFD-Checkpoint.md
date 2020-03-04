@@ -7,8 +7,12 @@ Screenshot of reactor equipment table
 ### E-605
 ### E-606
 ### E-607
+### E-608
+### E-609
 ### E-610
-### E-604
-### E-604
-### E-604
+### E-611
+### E-612
+### E-613
+### E-614
+### E-615
 ##Refrigeration Loop
