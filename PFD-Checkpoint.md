@@ -1,7 +1,7 @@
 # Equipment Summary
 ## Reactor Section
 Screenshot of reactor equipment table
-
+![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG)
 ## Separations Section
 ### E-604
 ### E-605
