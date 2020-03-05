@@ -3,6 +3,21 @@
 Screenshot of reactor equipment table
 ![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG)
 ## Separations Section
+### C-601A
+### C-601B
+### V-601
+### V-602
+### V-603 A/B
+### V-604
+### V-605
+### V-606
+### T-601
+### T-602
+### T-603
+### T-604
+### T-605
+### P-60X A/B
+Because aspen simulates pumps 
 ### E-604
 ### E-605
 ### E-606
