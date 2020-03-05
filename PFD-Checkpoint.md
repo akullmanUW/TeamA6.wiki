@@ -1,7 +1,7 @@
 # Equipment Summary
 
 ## PFD
-![](https://github.com/akullmanUW/TeamA6/blob/master/Labeled_PFD.vsdx)
+![](https://github.com/akullmanUW/TeamA6/blob/master/Labeled%20PFD.PNG)
 
 ## Reactor Section
 
