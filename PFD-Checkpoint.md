@@ -1,10 +1,11 @@
 # Equipment Summary
 ## Reactor Section
+
+![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG) <br>
 Note: The Reactor unit used in the processing plant was specified by the employer in the problem statement, including the Dowtherm cooling cycle. <br>
-![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG)<br>
 ## Separations Section
 ### Vessels
-![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG)<br>
+![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG) <br>
 ### C-601A
 ### C-601B
 ### T-601
