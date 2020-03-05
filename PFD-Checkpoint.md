@@ -1,6 +1,14 @@
 # Equipment Summary
 
 ## PFD
+
+### Reactor Section Equipment
+![](https://github.com/akullmanUW/TeamA6/blob/master/Reactor%20Section%20Equipment%20Key.PNG)
+### Separation 1 - 3 Equipment
+![](https://github.com/akullmanUW/TeamA6/blob/master/Separation%201-3%20Equipment%20Key.PNG)
+### Separation 4 - 5 Equipment
+![](https://github.com/akullmanUW/TeamA6/blob/master/Separation%204-5%20Equipment%20Key.PNG)
+
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Labeled%20PFD.PNG)
 
 ## Reactor Section
