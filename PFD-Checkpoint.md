@@ -21,8 +21,8 @@ Note: The Reactor unit used in the processing plant was specified by the employe
 
 ### Vessels
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG) <br>
-### C-601A
-### C-601B
+### Compressors
+![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Compressors.PNG) <br>
 ### Towers
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Towers.PNG) <br>
 ### Pumps
