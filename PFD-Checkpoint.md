@@ -32,18 +32,20 @@ Note: All pumps in the seperation section of the process come with paired contro
 Area: 85.65
 Duty of : 685264 Watts
 ### E-605
-Duty of : 685264 Watts
+Area of: 13.195
+Duty of : 456103 Watts
 ### E-606
-Duty of : 685264 Watts
+Area of 78.25
+Duty of : 405465 Watts
 ### E-607
-Duty of : 685264 Watts
+Duty of : 441579 Watts
 Area: 72.72
 ### E-608
 Area: 30.14
-Duty of : 685264 Watts
+Duty of : 186389 Watts
 ### E-609
 Area: 84.417
-Duty of : 685264 Watts
+Duty of : 603660 Watts
 ### E-610
 ### E-611
 ### E-612
