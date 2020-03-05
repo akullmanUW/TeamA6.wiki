@@ -3,6 +3,7 @@
 Note: The Reactor unit used in the processing plant was specified by the employer in the problem statement, including the Dowtherm cooling cycle. <br>
 ![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG)<br>
 ## Separations Section
+### Vessels
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG)<br>
 ### C-601A
 ### C-601B
@@ -19,8 +20,9 @@ Stainless steel tower with sieve trays
 Number of stages: 30 <br>
 Reflux Ratio: 0.22 <br>
 Feed stage: 17 <br>
-### P-60X A/B
-From analysis of the overall process, pressure only undergoes small changes, meaning the pumps are likely just used to move the fluid. They are not used to significantly change the pressure of streams. For this reason, we will assume that the Aspen simulation for distillation columns encompass the pumps. Looking more closely at our streams, most flow rates are at the lower end of the pump ranges given in table 11.9 (Heuristics for Pumps)in the text book. It is likely that these pumps are used to raise the fluid's pressure slightly, accounting for the pressure drop the fluid will experience before reaching its next destination. Looking at similar systems in Appendix B, we would recommenced a carbon steel centrifugal pump be used. 
+### Pumps
+![](https://github.com/akullmanUW/TeamA6/blob/master/Pumps.PNG) <br>
+Note: All pumps in the seperation section of the process come with paired control valves and serve not to pressurize the streams but simply move them to the next unit, so there would not be high head requirements; there exists no excessive high temperature in the streams, and the flowrate falls in the lower range for pump heuristics, according to the textbook. Therefore, a simple set of standards that satisfies the requirements was used (2kW, 50-70% efficient, Carbon Steel/Monel depending on risk of corrosion).
 ### E-604
 ### E-605
 ### E-606
