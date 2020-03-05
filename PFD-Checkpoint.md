@@ -1,9 +1,5 @@
 # Equipment Summary
 
-##PFD
-
-
-
 ## Reactor Section
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG) <br>
