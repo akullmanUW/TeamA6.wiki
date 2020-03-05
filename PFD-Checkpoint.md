@@ -36,43 +36,5 @@ Note: The Reactor unit used in the processing plant was specified by the employe
 ### Pumps
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Pumps.PNG) <br>
 Note: All pumps in the seperation section of the process come with paired control valves and serve not to pressurize the streams but simply move them to the next unit, so there would not be high head requirements; there exists no excessive high temperature in the streams, and the flowrate falls in the lower range for pump heuristics, according to the textbook. Therefore, a simple set of standards that satisfies the requirements was used (2kW, 50-70% efficient, Carbon Steel/Monel depending on risk of corrosion).
-### E-604
-Area: 85.65
-Duty of : 685264 Watts
-### E-605
-Area of: 13.195
-Duty of : 456103 Watts
-### E-606
-Area of 78.25
-Duty of : 405465 Watts
-### E-607
-Duty of : 441579 Watts
-Area: 72.72
-### E-608
-Area: 30.14
-Duty of : 186389 Watts
-### E-609
-Area: 84.417
-Duty of : 603660 Watts
-### E-610
-Area: 3.01
-Duty of : 24884 Watts
-### E-611
-Area: 3.07
-Duty of : 24881 Watts
-### E-612
-Tower reboiler using low pressure steam <br>
-Duty of 118,795 Watts <br>
-Area of 14.5 m<sup>2</sup>
-### E-613
-Tower condenser using refrigerated water <br>
-Duty of 119,661 Watts <br>
-Area of 18.51 m<sup>2</sup>
-### E-614
-Tower reboiler using low pressure steam <br>
-Duty of 147, 963 Watts <br>
-Area of 37.62<sub>2</sup>
-### E-615
-Tower condenser using cooling water <br>
-Duty of 145772 Watts <br>
-Area of 93.02 m<sup>2</sup>
+### Exchangers
+https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Exchangers.PNG
