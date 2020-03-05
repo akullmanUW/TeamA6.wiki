@@ -28,13 +28,13 @@ Note: The Reactor unit used in the processing plant was specified by the employe
 
 
 ### Vessels
-![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG) <br>
+![Vessels](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG) <br>
 ### Compressors
-![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Compressors.PNG) <br>
+![Compressors](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Compressors.PNG) <br>
 ### Towers
-![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Towers.PNG) <br>
+![Towers](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Towers.PNG) <br>
 ### Pumps
-![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Pumps.PNG) <br>
+![Pumps](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Pumps.PNG) <br>
 Note: All pumps in the seperation section of the process come with paired control valves and serve not to pressurize the streams but simply move them to the next unit, so there would not be high head requirements; there exists no excessive high temperature in the streams, and the flowrate falls in the lower range for pump heuristics, according to the textbook. Therefore, a simple set of standards that satisfies the requirements was used (2kW, 50-70% efficient, Carbon Steel/Monel depending on risk of corrosion).
 ### Exchangers
-https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Exchangers.PNG
+![Exchangers](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Exchangers.PNG)
