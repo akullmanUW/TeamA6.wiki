@@ -4,10 +4,21 @@
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Labeled%20PFD.PNG)
 
 ## Reactor Section
-
+![](https://github.com/akullmanUW/TeamA6/blob/master/Reactor%20Section.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/Streams_Reactor.PNG)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG) <br>
 Note: The Reactor unit used in the processing plant was specified by the employer in the problem statement, including the Dowtherm cooling cycle. <br>
 ## Separations Section
+
+### Separations 1 - 3
+![](https://github.com/akullmanUW/TeamA6/blob/master/Absorber%20Section%20Simulation%20Diagram.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/Absorber%20Section%20Stream%20Table.PNG)
+
+### Separations 4 - 5
+![](https://github.com/akullmanUW/TeamA6/blob/master/SEPflowsheet.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/stSEP.PNG)
+
+
 ### Vessels
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG) <br>
 ### C-601A
