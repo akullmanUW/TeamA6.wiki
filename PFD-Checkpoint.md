@@ -2,7 +2,7 @@
 
 ##PFD
 
-![](Labeled_PFD.vsdx) <br>
+
 
 ## Reactor Section
 
