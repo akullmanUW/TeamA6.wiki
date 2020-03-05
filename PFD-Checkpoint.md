@@ -1,8 +1,9 @@
 # Equipment Summary
 ## Reactor Section
 Screenshot of reactor equipment table
-![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG)<br>
 ## Separations Section
+![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG)<br>
 ### C-601A
 ### C-601B
 ### V-601
