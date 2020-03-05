@@ -15,7 +15,13 @@ Screenshot of reactor equipment table
 ### T-602
 ### T-603
 ### T-604
+Number of stages: 60 <br>
+Reflux Ratio: 40 <br>
+Feed stage: 32 <br>
 ### T-605
+Number of stages: 30 <br>
+Reflux Ratio: 0.22 <br>
+Feed stage: 17 <br>
 ### P-60X A/B
 From analysis of the overall process, pressure only undergoes small changes, meaning the pumps are likely just used to move the fluid. They are not used to significantly change the pressure of streams. For this reason, we will assume that the Aspen simulation for distillation columns encompass the pumps. Looking more closely at our streams, most flow rates are at the lower end of the pump ranges given in table 11.9 in the text book (Heuristics for Pumps). For design purposes, we recommend that a rotary pump is used. This type of pump can be very efficient (50-80%) at low flow rates. It is likely that these pumps are used to pump the fluid up to a pressure that accounts for pressure drop the fluid will experience before reaching its next destination. 
 ### E-604
