@@ -17,7 +17,7 @@ Screenshot of reactor equipment table
 ### T-604
 ### T-605
 ### P-60X A/B
-Because aspen simulates pumps 
+From analysis of the overall process, pressure only undergoes small changes, meaning the pumps are likely just used to move the fluid along in the process. They are not used to significantly change the pressure of streams. For this reason, we will assume that the Aspen simulation for columns provides sufficient detail and information to encompass the pumps. Looking more closely at our streams, most flow rates are at the lower end of the pump ranges given in table 11.9 in the text book (Heuristics for Pumps). For design purposes, we recommend that a rotary pump is used. This type of pump can be very efficient (50-80%) at low flow rates.
 ### E-604
 ### E-605
 ### E-606
