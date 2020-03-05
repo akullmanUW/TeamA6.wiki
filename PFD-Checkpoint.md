@@ -30,14 +30,20 @@ Note: The Reactor unit used in the processing plant was specified by the employe
 Note: All pumps in the seperation section of the process come with paired control valves and serve not to pressurize the streams but simply move them to the next unit, so there would not be high head requirements; there exists no excessive high temperature in the streams, and the flowrate falls in the lower range for pump heuristics, according to the textbook. Therefore, a simple set of standards that satisfies the requirements was used (2kW, 50-70% efficient, Carbon Steel/Monel depending on risk of corrosion).
 ### E-604
 Area: 85.65
+Duty of : 685264 Watts
 ### E-605
+Duty of : 685264 Watts
 ### E-606
+Duty of : 685264 Watts
 ### E-607
+Duty of : 685264 Watts
 Area: 72.72
 ### E-608
 Area: 30.14
+Duty of : 685264 Watts
 ### E-609
 Area: 84.417
+Duty of : 685264 Watts
 ### E-610
 ### E-611
 ### E-612
