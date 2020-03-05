@@ -6,12 +6,6 @@ Screenshot of reactor equipment table
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG)<br>
 ### C-601A
 ### C-601B
-### V-601
-### V-602
-### V-603 A/B
-### V-604
-### V-605
-### V-606
 ### T-601
 ### T-602
 ### T-603
