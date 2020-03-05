@@ -15,10 +15,12 @@ Screenshot of reactor equipment table
 ### T-602
 ### T-603
 ### T-604
+Carbon steel tower with sieve trays
 Number of stages: 60 <br>
 Reflux Ratio: 40 <br>
 Feed stage: 32 <br>
 ### T-605
+Carbon steel tower with sieve trays
 Number of stages: 30 <br>
 Reflux Ratio: 0.22 <br>
 Feed stage: 17 <br>
