@@ -9,8 +9,18 @@ Note: The Reactor unit used in the processing plant was specified by the employe
 ### C-601A
 ### C-601B
 ### T-601
+Stainless steel tower with sieve trays
+Number of stages: 21 <br>
+Reflux Ratio: 4.68 <br>
+Feed stage: 11 <br>
 ### T-602
+Stainless steel absorber with sieve trays
+Number of stages: 5 <br>
 ### T-603
+Stainless steel tower with sieve trays
+Number of stages: 14 <br>
+Reflux Ratio: 5.07 <br>
+Feed stage: 7 <br>
 ### T-604
 Stainless steel tower with sieve trays
 Number of stages: 60 <br>
