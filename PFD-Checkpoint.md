@@ -38,3 +38,4 @@ Note: The Reactor unit used in the processing plant was specified by the employe
 Note: All pumps in the seperation section of the process come with paired control valves and serve not to pressurize the streams but simply move them to the next unit, so there would not be high head requirements; there exists no excessive high temperature in the streams, and the flowrate falls in the lower range for pump heuristics, according to the textbook. Therefore, a simple set of standards that satisfies the requirements was used (2kW, 50-70% efficient, Carbon Steel/Monel depending on risk of corrosion).
 ### Exchangers
 ![Exchangers](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Exchangers.PNG)
+Note: Refrigerant is available on-site from a utility cycle, according to the problem statement. (-62C in & -35C out)
