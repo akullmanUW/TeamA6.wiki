@@ -47,7 +47,11 @@ Duty of : 186389 Watts
 Area: 84.417
 Duty of : 603660 Watts
 ### E-610
+Area: 3.01
+Duty of : 24884 Watts
 ### E-611
+Area: 3.07
+Duty of : 24881 Watts
 ### E-612
 Tower reboiler using low pressure steam <br>
 Duty of 118,795 Watts <br>
