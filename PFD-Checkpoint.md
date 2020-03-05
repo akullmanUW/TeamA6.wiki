@@ -1,4 +1,9 @@
 # Equipment Summary
+
+##PFD
+
+![](Labeled_PFD.vsdx) <br>
+
 ## Reactor Section
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG) <br>
