@@ -1,6 +1,6 @@
 # Equipment Summary
 ## Reactor Section
-Screenshot of reactor equipment table
+Note: The Reactor unit used in the processing plant was specified by the employer in the problem statement, including the Dowtherm cooling cycle. <br>
 ![](https://github.com/akullmanUW/TeamA6/blob/master/ReactorEquipment.PNG)<br>
 ## Separations Section
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Equipment_Vessels.PNG)<br>
