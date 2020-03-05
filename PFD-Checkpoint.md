@@ -51,3 +51,9 @@ Tower condenser using cooling water <br>
 Duty of 145772 Watts <br>
 Area of 93.02 m<sup>2</sup>
 ## Refrigeration Loop 
+Heat exchangers 604, 606, 611, and 613 use refrigeration water at a temperature lower than what is commonly available from utility companies. This loop creates cooling water available at -62 C and 0.5 bar.<br>
+### C-602A
+### C-602B
+### E-616
+### E-617
+### V-607
