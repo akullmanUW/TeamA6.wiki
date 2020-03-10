@@ -1,0 +1,83 @@
+# Letter of Transmittal
+
+This is a memorandum (if internal) or a letter (if external) to the appropriate person identifying the report. The report is actually an enclosure to this letter. Remember to refer to the original memorandum or problem statement. In order to get the reader’s attention, writing several sentences summarizing the bottom line is essential. You should always sign or initial this memo or letter. This letter stands alone. It contains no figures or tables, and does not reference any figures or tables contained within the report.
+
+# Title Page
+
+This must include the title, names of all contributors to the report, the business name (class number and name will suffice), and the date.
+
+# Abstract
+
+An abstract or executive summary should start on a new page and nothing else should appear on the same page.
+
+An executive summary is essentially a long abstract. Whereas an abstract is usually less than one typed page, an executive summary may be several pages. An executive summary is usually reserved for a very long report, while an abstract is appropriate for shorter reports. Very long reports may have executive summaries approaching ten pages. It is probably best for the executive summary to be less than 10% of the total report length. For our reports, an abstract is appropriate.
+
+At times, an entire report may be an executive summary plus appendices, usually if the report is short. This is essentially a short report without an abstract. In this case, the executive summary should have the same organization as a full report, without separate section headings. It should include key figures and tables, but need not include as much discussion as the full report. The results section may be abbreviated, with additional tables and figures well organized in the appendix. A key difference between an abstract and an executive summary is that an abstract stands alone. It contains no figures or tables, only rarely contains an equation, and does not refer to any figures or tables contained within the report.
+
+Either an abstract or an executive summary should convey to the reader, in a rapid and concise manner, what you did, what you conclude, and what you recommend. This is for the reader who may not read any further or for the reader who is deciding whether or not to read any further. Summarize the bottom line; do not discuss computational details unless they are unique and applicable beyond the report at hand. In an executive summary (but not in an abstract), do not be afraid to use a few well chosen graphs, pie charts or histograms to emphasize your important points, but choose these wisely in order to keep the length of the executive summary down.
+
+These instructions suggest that the contents of the abstract and letter of transmittal are similar. Since both sections are supposed to provide a summary of important conclusions, there will be significant repetition of content. The abstract usually contains more information than the letter of transmittal.
+
+# Contents
+
+This is only necessary for longer reports. At the top of the page, the proper title is “Contents,” not “Table of Contents.” Regardless of whether you include a table of contents, all pages of your report should be numbered, preferably at the top right corner or top center (the latter permits easy two-sided copying). Number, indent, or otherwise indicate sections, subsections, etc.
+
+# Introduction
+
+This is for the reader who continues past the abstract. The introduction is a one or two paragraph summary of what was assigned, what was done, and, (very briefly) how it was done. A summary of the constraints on the problem is appropriate, as well as some perspective on the specific problem in the context of the larger business picture. There should be no results or conclusions in the Introduction section.
+
+# Results
+
+The following are essential components of a results section:
+
+Labeled and dated process flow diagram (PFD).
+Stream flow tables. These must include temperature, pressure, phase, total mass flow rate, total molar flow rate, and component molar flow rates for each numbered stream.
+Manufacturing cost summary. Yearly revenue and expense (income from product sales, expenses for raw materials, utilities [itemized], equipment costs if calculated as an annual cost, personnel, etc.) must be included.
+Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). This should be itemized by piece of equipment.
+Equipment summary. A listing of equipment to be purchased and installed, with specifications required. This could be combined with 4. if not too long.
+The above should not appear without description. This section is held together by prose that provides the reader with a road map through the tables and figures of 1-5 above.
+
+Mention the PDF early in the prose of this section and refer to it often.
+
+Whichever you choose, figures and tables have a specific format. They are numbered in the order in which they appear in the report. They should appear on the pages immediately following where they are first cited in the prose. If a figure or table is not cited, it should appear in the report. Tables have a title at the top. Figures have a caption at the bottom, which, if a graph, should not simply repeat the axes (unacceptable: y vs. x; good: Plot illustrating…). Nothing should appear at the top of a figure. The fact that most software puts a figure title at the top is not a reason for you to have a title at the top. When you refer to a figure or figure or table, Figure #, Stream #, or Table # should be considered a proper name and, therefore, capitalized.
+
+Figures can be scatter plots, bar charts, or pie charts. Use scatter plots when the independent variable (x-axis) is quantitative e.g. temperature. Use bar charts when a non-quantitative independent variable is being plotted, e.g. cost (y-axis) vs. case study number or piece of equipment (x-axis). Use pie charts when relative amounts of quantities are being compared, and the quantities form a whole e.g. distribution of capital costs between individual equipment.
+
+When pie charts are used, the total quantity (corresponding to the whole pie) should be in a legend or outside the pie. Each slice should contain the percentage of the pie. When graphs are used, do not use “line charts” (where the x-axis has tick marks at irregular intervals) when the independent variable is numerical. Numbers on axes should all have the same number of decimal places. Increasing magnitude should always be to the right (x-axis) and up (y-axis).
+
+Avoid using 3-dimensional bar charts or scatter plots, especially when only two variables are used, i.e., if there is only one independent variable. Three-dimensional figures are very difficult to read. That your software uses 3-d plots as a default option is not a good reason to use them.
+
+For axes, use ranges in appropriately round numbers, i.e., from 0 to 20, not from 3.47 to 19.993. If possible, include zero in your scale for the proper perspective.
+
+For plot axes and tables of figures, use the appropriate number of significant figures.
+
+It is perfectly acceptable to use numbers in the written report. They are expected in a technical report, as are symbols. Learn to use the symbols in your word processor. For example, use 5°C, not five degrees C. Include lead zeroes in all numbers less than one, e.g., 0.25 instead of .25. When columns of figures are used (and these should be used sparingly), each figure in the column must have the same units. If a total is shown, it should be the sum of all numbers above it. Columns should be lined up by the decimal point or by where the decimal point would be.
+
+When reporting large costs, millions of dollars, for example, present no more that three or four significant figures. Just because your spreadsheet reports ten or more significant figures is no reason to present all of them. It is ludicrous to present a preliminary design down to the penny. Remember that people do not expect dollar figures to be in scientific notation. One million dollars should appear as $1 million or $1,000,000.
+
+# Discussion
+
+Now you go into more detail. This section is for the reader who still wants more information and is willing to read still further. Here you discuss the reasons for making choices and the reasons for discarding alternatives. This is where you discuss any optimization that was done. You might also discuss non routine or unique computational aspects.
+
+# Conclusions
+
+Nothing new is presented in this section. You should reiterate your important conclusions, which may have already been stated in the abstract, the executive summary, and/or the letter of transmittal. Usually these will involve dollars and process modifications. Be concise and clear; avoid lengthy paragraphs. Once again, remember the bottom line!
+
+# Recommendations
+
+This section includes recommendations for further action and/or further study. If there are few conclusions and recommendations, these two sections can be combined. Avoid recommendations that are “pie in the sky,” like finding a better catalyst.
+
+# References
+
+References may be listed by number, and cited in the text by this number, either as a superscript or as a number in parentheses or in brackets (preferred). Another method is to cite the reference by the author and year. You should consult the end of a chapter or the end of the book in any of your chemical engineering texts for the correct citation format. No references should appear that are not specifically cited in the report. Software should never be referenced unless you use it as a source of data.
+
+# Other Sections (Environmental Concerns)
+
+Sometimes, especially for longer reports, specialized additional sections are included, such as: Safety, Assumptions, Environmental Concerns, Risks, etc. The author should check with the prospective users of the document to determine the appropriate additional sections and what these sections should include.
+
+# Appendix
+
+This section contains your detailed calculations, computer programs, etc. A specific Table of Contents for the appendix is essential so the reader can easily find a particular calculation. Therefore, pages in the appendix must also be numbered. This numbering may be continuous with the main report, or you may start over. You may also choose to start numbering over for each appendix. If you do the latter, be sure to use a letter indicating the appendix in which the page is contained (e.g., page B-5 means page 5 of Appendix B). Include a copy of the full Aspen report (including the flowsheet) for your final case at the end.
+
+# Equations
+Equations may be used in different parts of a report, as needed. The proper format for equations is as follows. Equations are usually centered. All equations are numbered serially, with the equation number, usually right-justified. Only the number appears, either in parenthesis or in brackets. Just as with figures and tables, equations should be cited by number. Similarly, Equation # is a proper name and should be capitalized. It is not usual to refer to an equation by number before it appears.
