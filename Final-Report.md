@@ -28,12 +28,13 @@ The assigned objective of this project is to design and optimize a new productio
 Referring to the process flow diagram of a previously built allyl chloride facility, the process is put to simulation in Aspen in order to verify the performance of process units and information on streams and determine the appropriate specifications on equipment. With information from the simulated process, the revenue, costs of construction and costs of operation can then be estimated and combined, along with pre-determined internal hurdle rate, depreciation period, taxation rate and project life, to generate a net present value (NPV) of the project which evaluates the project's profitability. 
 
 # Results
-What follows is a PFD of our process.
+What follows is a PFD of our process (3/17/2020)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
-From left to right, you have the reactor block from project one, the separating section, and the refrigeration loop.
+From left to right, you have the reactor block from project one, the separating section, and the refrigeration loop. The details of each stream are included in the stream tables below. 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
-Labeled and dated process flow diagram (PFD).
-Stream flow tables. These must include temperature, pressure, phase, total mass flow rate, total molar flow rate, and component molar flow rates for each numbered stream.
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_15-18.PNG)
+
+The below lists details the equipment that is used in this plant. 
 Manufacturing cost summary. Yearly revenue and expense (income from product sales, expenses for raw materials, utilities [itemized], equipment costs if calculated as an annual cost, personnel, etc.) must be included.
 Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). This should be itemized by piece of equipment.
 Equipment summary. A listing of equipment to be purchased and installed, with specifications required. This could be combined with 4. if not too long.
