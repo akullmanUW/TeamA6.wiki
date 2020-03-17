@@ -4,14 +4,9 @@ This is a memorandum (if internal) or a letter (if external) to the appropriate 
 
 # Title Page
 ### Appendix C. Project 2. Design and Optimization of a New 20,000-Metric-Tons-per-Year Facility to Produce Allyl Chloride at La Nueva Cantina, Mexico
-
-### Andrew Kullman
-### John Lu
-### Tommy Yoo
-
+### Prepared by: Andrew Kullman, John Lu, Tommy Yoo
 Report compiled for CHEME 485 Process Design I Final Project
 Due 3/17/2020
-
 
 # Abstract
 
