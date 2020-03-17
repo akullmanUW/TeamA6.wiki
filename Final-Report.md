@@ -30,7 +30,7 @@ Referring to the process flow diagram of a previously built allyl chloride facil
 # Results
 
 The following are essential components of a results section:
-
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 Labeled and dated process flow diagram (PFD).
 Stream flow tables. These must include temperature, pressure, phase, total mass flow rate, total molar flow rate, and component molar flow rates for each numbered stream.
 Manufacturing cost summary. Yearly revenue and expense (income from product sales, expenses for raw materials, utilities [itemized], equipment costs if calculated as an annual cost, personnel, etc.) must be included.
