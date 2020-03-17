@@ -28,8 +28,9 @@ The assigned objective of this project is to design and optimize a new productio
 Referring to the process flow diagram of a previously built allyl chloride facility, the process is put to simulation in Aspen in order to verify the performance of process units and information on streams and determine the appropriate specifications on equipment. With information from the simulated process, the revenue, costs of construction and costs of operation can then be estimated and combined, along with pre-determined internal hurdle rate, depreciation period, taxation rate and project life, to generate a net present value (NPV) of the project which evaluates the project's profitability. 
 
 # Results
-
-The following are essential components of a results section:
+What follows is a PFD of our process.
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
+From left to right, you have the reactor block from project one, the separating section, and the refrigeration loop.
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 Labeled and dated process flow diagram (PFD).
 Stream flow tables. These must include temperature, pressure, phase, total mass flow rate, total molar flow rate, and component molar flow rates for each numbered stream.
