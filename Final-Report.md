@@ -58,26 +58,6 @@ Heat exchangers are used in multiple places in the process to using a variety of
  
 Manufacturing cost summary. Yearly revenue and expense (income from product sales, expenses for raw materials, utilities [itemized], equipment costs if calculated as an annual cost, personnel, etc.) must be included.
 Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). This should be itemized by piece of equipment.
-Equipment summary. A listing of equipment to be purchased and installed, with specifications required. This could be combined with 4. if not too long.
-The above should not appear without description. This section is held together by prose that provides the reader with a road map through the tables and figures of 1-5 above.
-
-Mention the PDF early in the prose of this section and refer to it often.
-
-Whichever you choose, figures and tables have a specific format. They are numbered in the order in which they appear in the report. They should appear on the pages immediately following where they are first cited in the prose. If a figure or table is not cited, it should appear in the report. Tables have a title at the top. Figures have a caption at the bottom, which, if a graph, should not simply repeat the axes (unacceptable: y vs. x; good: Plot illustrating…). Nothing should appear at the top of a figure. The fact that most software puts a figure title at the top is not a reason for you to have a title at the top. When you refer to a figure or figure or table, Figure #, Stream #, or Table # should be considered a proper name and, therefore, capitalized.
-
-Figures can be scatter plots, bar charts, or pie charts. Use scatter plots when the independent variable (x-axis) is quantitative e.g. temperature. Use bar charts when a non-quantitative independent variable is being plotted, e.g. cost (y-axis) vs. case study number or piece of equipment (x-axis). Use pie charts when relative amounts of quantities are being compared, and the quantities form a whole e.g. distribution of capital costs between individual equipment.
-
-When pie charts are used, the total quantity (corresponding to the whole pie) should be in a legend or outside the pie. Each slice should contain the percentage of the pie. When graphs are used, do not use “line charts” (where the x-axis has tick marks at irregular intervals) when the independent variable is numerical. Numbers on axes should all have the same number of decimal places. Increasing magnitude should always be to the right (x-axis) and up (y-axis).
-
-Avoid using 3-dimensional bar charts or scatter plots, especially when only two variables are used, i.e., if there is only one independent variable. Three-dimensional figures are very difficult to read. That your software uses 3-d plots as a default option is not a good reason to use them.
-
-For axes, use ranges in appropriately round numbers, i.e., from 0 to 20, not from 3.47 to 19.993. If possible, include zero in your scale for the proper perspective.
-
-For plot axes and tables of figures, use the appropriate number of significant figures.
-
-It is perfectly acceptable to use numbers in the written report. They are expected in a technical report, as are symbols. Learn to use the symbols in your word processor. For example, use 5°C, not five degrees C. Include lead zeroes in all numbers less than one, e.g., 0.25 instead of .25. When columns of figures are used (and these should be used sparingly), each figure in the column must have the same units. If a total is shown, it should be the sum of all numbers above it. Columns should be lined up by the decimal point or by where the decimal point would be.
-
-When reporting large costs, millions of dollars, for example, present no more that three or four significant figures. Just because your spreadsheet reports ten or more significant figures is no reason to present all of them. It is ludicrous to present a preliminary design down to the penny. Remember that people do not expect dollar figures to be in scientific notation. One million dollars should appear as $1 million or $1,000,000.
 
 # Discussion
 
