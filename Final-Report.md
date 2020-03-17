@@ -66,7 +66,7 @@ Nothing new is presented in this section. You should reiterate your important co
 
 # Recommendations
 
-This section includes recommendations for further action and/or further study. If there are few conclusions and recommendations, these two sections can be combined. Avoid recommendations that are “pie in the sky,” like finding a better catalyst.
+We would recommend and analysis on the reactor section. One of the largest costs is the fired heater, which itself has a grass roots cost of 1.75 million dollars and annual utilities cost of almost 750 thousand dollars. 
 
 # References
 
