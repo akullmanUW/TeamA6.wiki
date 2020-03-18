@@ -15,14 +15,19 @@ In response to our assignment to design and optimize a new allyl chloride facili
 ### Appendix C. Project 2. Design and Optimization of a New 20,000-Metric-Tons-per-Year Facility to Produce Allyl Chloride at La Nueva Cantina, Mexico
 ### Prepared by: Andrew Kullman, John Lu, Tommy Yoo
 Report compiled for CHEME 485 Process Design I Final Project
-Due 3/17/2020
+Due 3/19/2020
 
 # Abstract
 
-In response to the company's goal of expanding the allyl chloride production 
+In response to the company's goal of expanding the allyl chloride production, we are tasked with designing and optimizing a new, 20,000-metric-ton-per-year allyl chloride production facility in La Nueva Cantina, Mexico. The facility uses the synthesis reaction of propylene and chlorine in a high temperature fluidized-bed reactor to produce allyl chloride and small amounts of by-products.
+ 
+We referred to the company’s existing allyl chloride facility in process design but made minor changes to accommodate the new production objective and certain economic circumstances that differ from those revolving the design of the old plant, the raw material cost, for example. The simulation software Aspen was used to generate and/or verify decisions on stream flow rates, equipment specifications, etc. Several iterations of simulations and optimization were performed. Changes made to the existing design were mostly focused on equipment that involve large utility costs, such as high-power compressors and high-duty heat exchangers.
+
+The final design of the facility’s estimated grassroots cost is $9,900,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using economic constraints provided by the assignment memo: 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) is estimated to be $9,100,000, with a discounted rate of return at 24.8% and a payback period of 3.0 years. 
+
+
 
 # Introduction
-
 
 The assigned objective of this project is to design and optimize a new production facility that produces allyl chloride on a 20,000-metric-ton-per-year basis through the synthesis reaction between propylene and chlorine. A process flow diagram of a previously built allyl chloride facility is provided, and any part of the process except the reactor unit can be altered with the overall purpose of maximizing the project's net present value (NPV).
 
