@@ -36,12 +36,12 @@ The original process from the old plant is put to simulation in Aspen in order t
 This design was entered into the CAPCOST spreadsheet where utilities, cost of manufacture and cost of labor were all calculated. This information was coupled with the financial information provided to determine the NPV for the processing plant. 
 
 # Results
-What follows is a PFD of our process (3/17/2020)
+Below in Figure X is a PFD of our designed process (3/19/2020)
 <div align="center">Figure x: Process Flow Diagram</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
 
-From left to right are the reactor section and a series of separation columns. The details of each stream are included in the stream tables below. Major inlets into the process are Propylene, chloride, and deionized water. The outlets are a hydrochloric acid waste stream, a mixed chlorides products stream, chloropropene by-product stream, propylene recycle, and the desired allyl chloride product.
+Major inlets into the process are propylene, chlorine, and deionized water. The outlets streams are a hydrochloric acid waste stream, a mixed chlorides by-product stream, a chloropropene by-product stream, a recycled propylene stream, and the allyl chloride product stream. The details of each stream are included in Table X below. 
 <div align="center">Table x: Process Stream Table</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
