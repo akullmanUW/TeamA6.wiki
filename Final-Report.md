@@ -33,6 +33,8 @@ The assigned objective of this project is to design and optimize a new productio
 
 The original process from the old plant is put to simulation in Aspen in order to verify the performance of process units and information on streams. Based on the simulation results, changes and tweaks to stream flow rates, utilities, and equipment were made in consideration for general practicality, project objective, and greater profitability. Several iterations of simulation-optimization took place before a final design could be determined. 
 
+This design was entered into the CAPCOST spreadsheet where utilities, cost of manufacture and cost of labor were all calculated. This information was coupled with the financial information provided to determine the NPV for the processing plant. 
+
 # Results
 What follows is a PFD of our process (3/17/2020)
 <div align="center">Figure x: Process Flow Diagram</div>
