@@ -2,6 +2,9 @@
 
 This is a memorandum (if internal) or a letter (if external) to the appropriate person identifying the report. The report is actually an enclosure to this letter. Remember to refer to the original memorandum or problem statement. In order to get the reader’s attention, writing several sentences summarizing the bottom line is essential. You should always sign or initial this memo or letter. This letter stands alone. It contains no figures or tables, and does not reference any figures or tables contained within the report.
 
+Our assignment is to design a new, 20,000-metric-ton-per-year allyl chloride production facility in La Nueva Cantina, Mexico. The facility produces allyl chloride from the synthesis reaction of propylene and chlorine in a fluidized-bed reactor. 
+Enclosed is a detailed report on our project. To summarize, we largely referred to the company’s existing allyl chloride facility in process design but made minor changes to accommodate the new production objective and other differing economic circumstances. The estimated grassroots cost of the facility is $9,900,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using a 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) comes to $9,100,000, with a discounted rate of return at 24.8% and a payback period of 3 years. 
+
 # Title Page
 ### Appendix C. Project 2. Design and Optimization of a New 20,000-Metric-Tons-per-Year Facility to Produce Allyl Chloride at La Nueva Cantina, Mexico
 ### Prepared by: Andrew Kullman, John Lu, Tommy Yoo
