@@ -51,7 +51,7 @@ The process flow diagram is shown in Figure X.
 
 <p>Stream tables and summaries of major equipment are shown in Tables X and Y, respectively. 
 
-### Table x: Process Stream Table
+##### Table x: Process Stream Table
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_15-18.PNG)
@@ -59,7 +59,7 @@ The process flow diagram is shown in Figure X.
 The design for the reactor section remains mostly unaltered from the existing design due to the specified restraint that the reactor unit cannot be modified. The propylene feed is heated by a natural gas heater, H-601, and mixed with chlorine before being fed to the fluidized-bed reactor R-601. The reactor temperature is controlled at 511°C with a Dowtherm cooling cycle that comes with the reactor, which includes the cooler E-601 and pumps P-601 A/B. The heat of the product stream is used at the waste heat boiler E-602 to turn boiler feed water to low-pressure steam, which can be used on-site or sold. The product stream is then further cooled at E-603 using cooling water and brought to an even lower temperature at E-604 using low-temperature refrigerant. 
 
 The equipment parameters for the specified reactor section are:
-### Table x: Major Equipment Summary
+##### Table x: Major Equipment Summary
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Reactor.PNG)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_FiredHeater.PNG)
