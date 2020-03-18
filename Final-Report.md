@@ -1,7 +1,14 @@
-# Letter of Transmittal
+# Response Memorandum
 
-As per our assignment, we are tasked with designing and optimizing a new, 20,000-metric-ton-per-year allyl chloride production facility in La Nueva Cantina, Mexico. The facility produces allyl chloride from the synthesis reaction of propylene and chlorine in a fluidized-bed reactor. 
-Enclosed is a detailed report on our project. To summarize, we largely referred to the company’s existing allyl chloride facility in process design but made minor changes to accommodate the new production objective and other differing economic circumstances. The estimated grassroots cost of the facility is $9,900,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using a 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) comes to $9,100,000, with a discounted rate of return at 24.8% and a payback period of 3 years. See the report for the process flow diagram and a more detailed economic analysis.
+TO: Chad Curtis, VP Engineering
+FROM: John Lu, Andrew Kullman, & Tommy Yoo, Junior Process Engineers
+RE: Allyl Chloride Facility
+DATE: March 19th, 2020
+Copies: Griffin Ruehl, Senior Process Engineer
+	Jack Rumpt, Senior Process Engineer
+Attachments: Report “Design and Optimization of a New 20,000-Metric-Ton-Per-Year Allyl Chloride Facility”
+In response to our assignment to design and optimize a new allyl chloride facility, attached is a report that details our study on the production of 2,2000 ton per year of 99.9 wt% allyl chloride via the high temperature chlorination of propylene. Based on the economic and operational constraints provided in the assignment, the process has a net present value (NPV) of $9,100,000, a discounted rate of return of 24.8% and a discounted payback period of 3.0 years. The fixed capital investment is estimated at $9,900,000 and the annual operating cost is $38,300,000/yr. A summary of all major pieces of equipment, operating costs, and other relevant economic and process information can be found in the report. 
+
 
 # Title Page
 ### Appendix C. Project 2. Design and Optimization of a New 20,000-Metric-Tons-per-Year Facility to Produce Allyl Chloride at La Nueva Cantina, Mexico
