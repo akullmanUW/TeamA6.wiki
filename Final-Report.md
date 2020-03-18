@@ -30,6 +30,7 @@ The original process from the old plant is put to simulation in Aspen in order t
 
 # Results
 What follows is a PFD of our process (3/17/2020)
+### Figure 1
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
 From left to right are the reactor section and a series of separation columns. The details of each stream are included in the stream tables below. Major inlets into the process are Propylene, chloride, and deionized water. The outlets are a hydrochloric acid waste stream, a mixed chlorides products stream, chloropropene by-product stream, propylene recycle, and the desired allyl chloride product.
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
