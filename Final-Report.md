@@ -1,9 +1,7 @@
 # Letter of Transmittal
 
-This is a memorandum (if internal) or a letter (if external) to the appropriate person identifying the report. The report is actually an enclosure to this letter. Remember to refer to the original memorandum or problem statement. In order to get the reader’s attention, writing several sentences summarizing the bottom line is essential. You should always sign or initial this memo or letter. This letter stands alone. It contains no figures or tables, and does not reference any figures or tables contained within the report.
-
-Our assignment is to design a new, 20,000-metric-ton-per-year allyl chloride production facility in La Nueva Cantina, Mexico. The facility produces allyl chloride from the synthesis reaction of propylene and chlorine in a fluidized-bed reactor. 
-Enclosed is a detailed report on our project. To summarize, we largely referred to the company’s existing allyl chloride facility in process design but made minor changes to accommodate the new production objective and other differing economic circumstances. The estimated grassroots cost of the facility is $9,900,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using a 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) comes to $9,100,000, with a discounted rate of return at 24.8% and a payback period of 3 years. 
+As per our assignment, we are tasked with designing and optimizing a new, 20,000-metric-ton-per-year allyl chloride production facility in La Nueva Cantina, Mexico. The facility produces allyl chloride from the synthesis reaction of propylene and chlorine in a fluidized-bed reactor. 
+Enclosed is a detailed report on our project. To summarize, we largely referred to the company’s existing allyl chloride facility in process design but made minor changes to accommodate the new production objective and other differing economic circumstances. The estimated grassroots cost of the facility is $9,900,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using a 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) comes to $9,100,000, with a discounted rate of return at 24.8% and a payback period of 3 years. See the report for the process flow diagram and a more detailed economic analysis.
 
 # Title Page
 ### Appendix C. Project 2. Design and Optimization of a New 20,000-Metric-Tons-per-Year Facility to Produce Allyl Chloride at La Nueva Cantina, Mexico
@@ -13,15 +11,7 @@ Due 3/17/2020
 
 # Abstract
 
-An abstract or executive summary should start on a new page and nothing else should appear on the same page.
-
-An executive summary is essentially a long abstract. Whereas an abstract is usually less than one typed page, an executive summary may be several pages. An executive summary is usually reserved for a very long report, while an abstract is appropriate for shorter reports. Very long reports may have executive summaries approaching ten pages. It is probably best for the executive summary to be less than 10% of the total report length. For our reports, an abstract is appropriate.
-
-At times, an entire report may be an executive summary plus appendices, usually if the report is short. This is essentially a short report without an abstract. In this case, the executive summary should have the same organization as a full report, without separate section headings. It should include key figures and tables, but need not include as much discussion as the full report. The results section may be abbreviated, with additional tables and figures well organized in the appendix. A key difference between an abstract and an executive summary is that an abstract stands alone. It contains no figures or tables, only rarely contains an equation, and does not refer to any figures or tables contained within the report.
-
-Either an abstract or an executive summary should convey to the reader, in a rapid and concise manner, what you did, what you conclude, and what you recommend. This is for the reader who may not read any further or for the reader who is deciding whether or not to read any further. Summarize the bottom line; do not discuss computational details unless they are unique and applicable beyond the report at hand. In an executive summary (but not in an abstract), do not be afraid to use a few well chosen graphs, pie charts or histograms to emphasize your important points, but choose these wisely in order to keep the length of the executive summary down.
-
-These instructions suggest that the contents of the abstract and letter of transmittal are similar. Since both sections are supposed to provide a summary of important conclusions, there will be significant repetition of content. The abstract usually contains more information than the letter of transmittal.
+In response to the company's goal of expanding the allyl chloride production 
 
 # Introduction
 
