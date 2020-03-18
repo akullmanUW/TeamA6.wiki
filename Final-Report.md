@@ -43,7 +43,7 @@ Below in Figure X is a PFD of our designed process (3/19/2020)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
 <div align="center">Figure x: Process Flow Diagram</div>
 
-Major inlets into the process are propylene, chlorine, and deionized water. The outlets streams are a hydrochloric acid waste stream, a mixed chlorides by-product stream, a chloropropene by-product stream, a recycled propylene stream, and the allyl chloride product stream. The details of each stream are included in Table X below. 
+<p>Major inlets into the process are propylene, chlorine, and deionized water. The outlets streams are a hydrochloric acid waste stream, a mixed chlorides by-product stream, a chloropropene by-product stream, a recycled propylene stream, and the allyl chloride product stream. The details of each stream are included in Table X below. 
 <div align="center">Table x: Process Stream Table</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
