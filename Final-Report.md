@@ -31,7 +31,7 @@ The original process from the old plant is put to simulation in Aspen in order t
 # Results
 What follows is a PFD of our process (3/17/2020)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
-From left to right, you have the reactor block from project one, the separating section, and the refrigeration loop. The details of each stream are included in the stream tables below. 
+From left to right are the reactor section and a series of separation columns. The details of each stream are included in the stream tables below. 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_15-18.PNG)
 
