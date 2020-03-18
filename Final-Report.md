@@ -123,7 +123,7 @@ Running the simulations with different thermodynamic methods would be interestin
 
 # References
 
-References may be listed by number, and cited in the text by this number, either as a superscript or as a number in parentheses or in brackets (preferred). Another method is to cite the reference by the author and year. You should consult the end of a chapter or the end of the book in any of your chemical engineering texts for the correct citation format. No references should appear that are not specifically cited in the report. Software should never be referenced unless you use it as a source of data.
+1. Turton, R. (2012). Analysis, synthesis, and design of chemical processes (4th ed., Prentice-Hall international series in the physical and chemical engineering sciences). Upper Saddle River, NJ: Prentice Hall.
 
 # Other Sections (Environmental Concerns)
 
