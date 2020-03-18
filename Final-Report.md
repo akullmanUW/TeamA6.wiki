@@ -37,8 +37,8 @@ The original process from the old plant is put to simulation in Aspen in order t
 This design was entered into the CAPCOST spreadsheet where utilities, cost of manufacture and cost of labor were all calculated. This information was coupled with the financial information provided to determine the NPV for the processing plant. 
 
 # Results
-Below in Figure X is a PFD of our designed process (3/19/2020)
 
+The process flow diagram is shown in Figure X. 
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
 <div align="center">Figure x: PFD of the Allyl Chloride Production Facility </div>
