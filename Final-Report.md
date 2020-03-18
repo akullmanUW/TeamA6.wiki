@@ -31,14 +31,14 @@ The original process from the old plant is put to simulation in Aspen in order t
 # Results
 What follows is a PFD of our process (3/17/2020)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
-From left to right are the reactor section and a series of separation columns. The details of each stream are included in the stream tables below. 
+From left to right are the reactor section and a series of separation columns. The details of each stream are included in the stream tables below. Major inlets into the process are Propylene, chloride, and deionized water. The outlets are a hydrochloric acid waste stream, a mixed chlorides products stream, chloropropene by-product stream, propylene recycle, and the desired allyl chloride product.
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_15-18.PNG)
 
-The below lists detail the equipment that is used in this plant. The equipment parameters for the reactor section given are:
+The below lists detail the equipment that is used in this plant. The equipment parameters for the specified reactor section are:
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Reactor.PNG)
 
-After the reactor section, products enter the seperation section which is defined by a series of columns. These columns are specific to separating different components. and creating the varied product streams.
+After the reactor section, products enter the seperation section which is defined by a series of columns. These columns are specific to separating different components produced in the reactor, and creating the various product streams.
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Towers.PNG)
 
