@@ -5,7 +5,7 @@ FROM: John Lu, Andrew Kullman, & Tommy Yoo, Junior Process Engineers <br>
 RE: Allyl Chloride Facility <br>
 DATE: March 19th, 2020 <br>
 COPIES: Griffin Ruehl, Senior Process Engineer <br>
-<pre> Jack Rumpt, Senior Process Engineer <br>
+Jack Rumpt, Senior Process Engineer <br>
 ATTACHMENTS: Report “Design and Optimization of a New 20,000-Metric-Tons-per-Year Facility to Produce Allyl Chloride at La Nueva Cantina, Mexico” <br>
 
 In response to our assignment to design and optimize a new allyl chloride facility, attached is a report that details our study on the production of 2,2000 ton per year of 99.9 wt% allyl chloride via the high temperature chlorination of propylene. Based on the economic and operational constraints provided in the assignment, the process has a net present value (NPV) of $9,100,000, a discounted rate of return of 24.8% and a discounted payback period of 3.0 years. The fixed capital investment is estimated at $9,900,000 and the annual operating cost is $38,300,000/yr. A summary of all major pieces of equipment, operating costs, and other relevant economic and process information can be found in the report. 
