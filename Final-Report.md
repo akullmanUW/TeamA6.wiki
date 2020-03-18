@@ -80,7 +80,9 @@ Nothing new is presented in this section. You should reiterate your important co
 
 # Recommendations
 
-We would recommend and analysis on the reactor section. One of the largest costs is the fired heater, which itself has a grass roots cost of 1.75 million dollars and annual utilities cost of almost 750 thousand dollars. 
+We would recommend an analysis on the reactor section. One of the largest costs is the fired heater, which itself has a grass roots cost of 1.75 million dollars and annual utilities cost of almost 750 thousand dollars. Additionally, the reactor itself is expensive. Different reactor types and configuration should be looked into along with how CAPCOST is used to cost the reactor. It is approximated here as a heat exchanger which could be wildly inaccurate. 
+
+The compressors are rather expensive and an alternative pressurizing process or utilization of propylene at lower pressures should be investigated.  
 
 # References
 
