@@ -48,7 +48,8 @@ The process flow diagram is shown in Figure X.
 <p>The two-phase stream exiting E-604 is sent to the phase separator V-601 where the liquid is taken off and fed to the HCl column, T-601. The overhead of T-601 consists of propylene and hydrogen chloride that were separated from the crude allyl chloride and is then mixed with the vapor stream from V-601 and sent to the HCl absorber using deionized water to separate almost all hydrogen chloride from propylene exit in the bottoms as 31.5 wt%, or 20° Baumé, aqueous HCl. Crude allyl chloride from T-601 is fed to the propylene tower T-603 where propylene is separated overhead and mixed with propylene exiting T-602 and fed to the activated carbon adsorption vessel, V-603, to remove all residue water and hydrogen chloride. The purified propylene then passes through a pair of compressors and coolers before getting recycled to propylene storage. 
 
 <p>The bottoms product of T-603 is fed to the chloropropene tower T-604 where chloropropene is taken off in the overhead stream while the bottoms is fed to the allyl chloride tower T-605 where the overhead product is highly purified (99.9% by mole) allyl chloride and is sent to storage at 55°C. 
-Stream tables and summaries of major equipment are shown in Tables X and Y, respectively. 
+
+<p>Stream tables and summaries of major equipment are shown in Tables X and Y, respectively. 
 
 <div align="center">Table x: Process Stream Table</div>
 
