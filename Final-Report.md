@@ -35,46 +35,58 @@ The original process from the old plant is put to simulation in Aspen in order t
 
 # Results
 What follows is a PFD of our process (3/17/2020)
-
-![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
 <div align="center">Figure x: Process Flow Diagram</div>
 
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
+
 From left to right are the reactor section and a series of separation columns. The details of each stream are included in the stream tables below. Major inlets into the process are Propylene, chloride, and deionized water. The outlets are a hydrochloric acid waste stream, a mixed chlorides products stream, chloropropene by-product stream, propylene recycle, and the desired allyl chloride product.
+<div align="center">Table x: Process Stream Table</div>
+
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_15-18.PNG)
-<div align="center">Figure x: Process Stream Table</div>
+
 
 The following lists detail the equipment that is used in this plant. The equipment parameters for the specified reactor section are:
-![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Reactor.PNG)
 <div align="center">Figure x: Reactor Section Equipment</div>
+
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Reactor.PNG)
+
 After the reactor section, products enter the seperation section which is defined by a series of columns. These columns are specific to separating different components produced in the reactor, and creating the various product streams.
+<div align="center">Figure x: Separation Towers Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Towers.PNG)
-<div align="center">Figure x: Separation Towers Equipment</div>
+
 Several vessels exist in the plant, both as reflux drums in the towers and as storage and mixing containers. These are crucial to maintaining control of phases through the process.  
+<div align="center">Figure x: Vessels Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Vessels.PNG)
-<div align="center">Figure x: Vessels Equipment</div>
+
 Pumps are used in the plant to regulate pressure by accounting for pressure drop in pipes as product moves between units.
+<div align="center">Figure x: Pumps Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Pumps.PNG)
-<div align="center">Figure x: Pumps Equipment</div>
+
 Two compressors are used to modify the pressure of the propylene. The reactor does not operate at 100% efficiency, and as such, it is desirable to recover and reuse the un-reacted propylene. Propylene is provided to the process at a high pressure so it also necessary to pressurize the propylene before returning  it.
+<div align="center">Figure x: Compressor Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Compressors.PNG)
-<div align="center">Figure x: Compressor Equipment</div>
+
 Heat exchangers are used in multiple places in the process, using a variety of utilities. Of note, E-602, which is included in the reaction section, uses boiler feed water and creates low pressure steam. This can be used elsewhere in the factory, reducing the total low pressure steam requirement. All of the distillation columns use refrigerated water in their condensers and low pressure steam in their reboilers. The refrigerated water used in these towers is colder than what is commonly available from utility companies. This plant uses a heat exchanger loop detailed in the above PFD. Implementation of the loop is beyond the scope of this report.
+<div align="center">Figure x: Heat Exchanger Equipment</div>
+
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Exchangers.PNG)
-<div align="center">Figure x: Heat Exchanger Equipment</div> 
+ 
 Equipment, including the predetermined reactor section, was entered into CAPCOST to determine price and utility of the equipment. CEPCI 397 was used for all CAPCOST analysis. 
 
 Raw materials were entered and costed using values available in the class textbook. 
+<div align="center">Table x: Material costs tabulated in CAPCOST</div>
+
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/materials_final.png)
-<div align="center">Figure x: Material costs tabulated in CAPCOST</div>
 Equipment cost and their corresponding utilities are summarized in the table below. 
+<div align="center">Table x: Equipment cost manufacturing and utility costs</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Equipment_utilities_final.png)
-<div align="center">Figure x: Equipment cost manufacturing and utility costs</div>
+
 Economic analysis using the parameters provided in the problem resulted in the following cash flow diagram.
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/cfd_temp.png)
 
