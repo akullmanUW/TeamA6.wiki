@@ -24,8 +24,9 @@ These instructions suggest that the contents of the abstract and letter of trans
 
 This is for the reader who continues past the abstract. The introduction is a one or two paragraph summary of what was assigned, what was done, and, (very briefly) how it was done. A summary of the constraints on the problem is appropriate, as well as some perspective on the specific problem in the context of the larger business picture. There should be no results or conclusions in the Introduction section.
 
-The assigned objective of this project is to design and optimize a new production facility that produces allyl chloride on a 20,000-metric-ton-per-year basis through the synthesis reaction between propylene and chlorine. 
-Referring to the process flow diagram of a previously built allyl chloride facility, the process is put to simulation in Aspen in order to verify the performance of process units and information on streams and determine the appropriate specifications on equipment. With information from the simulated process, the revenue, costs of construction and costs of operation can then be estimated and combined, along with pre-determined internal hurdle rate, depreciation period, taxation rate and project life, to generate a net present value (NPV) of the project which evaluates the project's profitability. 
+The assigned objective of this project is to design and optimize a new production facility that produces allyl chloride on a 20,000-metric-ton-per-year basis through the synthesis reaction between propylene and chlorine. A process flow diagram of a previously built allyl chloride facility is available and any part of the process except the reactor unit can be altered with the overall purpose of maximizing the project's net present value (NPV).
+
+The original process from the old plant is put to simulation in Aspen in order to verify the performance of process units and information on streams, which are necessary for the purpose of optimization. Based on the simulation results, changes and tweaks to stream flow rates, utilities, and equipment were made in consideration for general practicality, project objective, and greater profitability. Several iterations took place before a final design could be determined.
 
 # Results
 What follows is a PFD of our process (3/17/2020)
