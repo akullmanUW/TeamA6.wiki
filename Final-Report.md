@@ -30,7 +30,7 @@ The final design of the facility’s estimated grassroots cost is $9,900,000, wi
 
 # Introduction
 
-The assigned objective of this project is to design and optimize a new production facility that produces allyl chloride on a 20,000-metric-ton-per-year basis through the synthesis reaction between propylene and chlorine. A process flow diagram of a previously built allyl chloride facility is provided, and any part of the process except the reactor unit can be altered with the overall purpose of maximizing the project's net present value (NPV).
+The assigned objective of this project is to design and optimize a new production facility that produces allyl chloride on a 20,000-metric-ton-per-year basis through the synthesis reaction between propylene and chlorine. A process flow diagram of a previously built allyl chloride facility of the company is provided, and any part of the process except the reactor unit can be altered with the overall purpose of maximizing the project's net present value (NPV).
 
 The original process from the old plant is put to simulation in Aspen in order to verify the performance of process units and information on streams. Based on the simulation results, changes and tweaks to stream flow rates, utilities, and equipment were made in consideration for general practicality, project objective, and greater profitability. Several iterations of simulation-optimization took place before a final design could be determined. 
 
