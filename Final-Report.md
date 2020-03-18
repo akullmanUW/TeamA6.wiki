@@ -47,13 +47,19 @@ Major inlets into the process are propylene, chlorine, and deionized water. The 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_15-18.PNG)
 
+The following lists detail the equipment that is used in this plant.
 
-The following lists detail the equipment that is used in this plant. The equipment parameters for the specified reactor section are:
+The reactor section involves streams 1 through 4. As mentioned, the design for this section is fixed. Propylene is heated by a natural gas heater and mixed with chlorine before being fed to a fluidized-bed type reactor. The reactor is cooled with a cooling water heat exchanger and pump loop while products exit and are cooled by a waste heat boiler and another heat exchanger. The waste heat boiler uses boiler feed water and creates low pressure steam, which is used in other areas of the plant. 
+
+The equipment parameters for the specified reactor section are:
 <div align="center">Figure x: Reactor Section Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Reactor.PNG)
 
-After the reactor section, products enter the seperation section which is defined by a series of columns. These columns are specific to separating different components produced in the reactor, and creating the various product streams.
+After the reactor section, products enter the separation section which is defined by a series of columns and contains the remainder of the streams (4 through 18). These columns are specific to separating different components produced in the reactor, and creating the various product streams.
+
+First, the two-phase stream 4 from the reactor section enters V-601, an allyl chloride phase separator. This sends a vapor phase to the bottom of an absorption tower, T-602, and a liquid phase to a distillation column in stream 7. The top product from this distillation column is combined with the vapor from V-601 headed to the absorption tower after a HCl vaporizer. This stream is primarily HCl and propylene. The bottoms of T-601 is fed into T-603 in stream 7. This stream contains a small amount of propylene that will be seperated in T-603 as well as all of the chlorinated hydrocarbon products which will exit in stream 14 as bottoms product. The absorption tower, T-602 has an outlet HCl stream. This stream, because of its acidity adds an additional cost of disposal to the CAPCOST economic analysis. The other outlet from the absorption tower is an almost pure vapor propylene stream. This must be recycled to reduce costs, so pressure is increased and the stream is cooled by a set of condenser and heat exchanger units. Stream 14, the bottoms product of T-603 heads to a pair of distillation collumns, T-604 and T-605 for the final separation. The three resulting streams are all considered products from the plant. chloropropene is removed first as a top product from T-604. The remainder exits from the bottom in stream 16 to T-605 where Allyl chloride is the top product and the mixed chlorides exit from the bottoms in streams 17 and 18.  
+
 <div align="center">Figure x: Separation Towers Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Towers.PNG)
@@ -112,6 +118,8 @@ Nothing new is presented in this section. You should reiterate your important co
 We would recommend an analysis on the reactor section. One of the largest costs is the fired heater, which itself has a grass roots cost of 1.75 million dollars and annual utilities cost of almost 750 thousand dollars. Additionally, the reactor itself is expensive. Different reactor types and configuration should be looked into along with how CAPCOST is used to cost the reactor. It is approximated here as a heat exchanger which could be wildly inaccurate. 
 
 The compressors are rather expensive and an alternative pressurizing process or utilization of propylene at lower pressures should be investigated.  
+
+Running the simulations with different thermodynamic methods would be interesting. Chlorine is a halogen and is known to complicate calculations in certain methods. SRK might not be the most suitable method, or at least not for every unit.
 
 # References
 
