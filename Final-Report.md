@@ -8,7 +8,7 @@ TO: Chad Curtis, VP Engineering <br>
 Jack Rumpt, Senior Process Engineer <br>
 <p>ATTACHMENTS: Report “Design and Optimization of a New 20,000-Metric-Tons-per-Year Facility to Produce Allyl Chloride at La Nueva Cantina, Mexico” <br>
 
-In response to our assignment to design and optimize a new allyl chloride facility, attached is a report that details our study on the production of 2,2000 ton per year of 99.9 wt% allyl chloride via the high temperature chlorination of propylene. Based on the economic and operational constraints provided in the assignment, the process has a net present value (NPV) of $9,100,000, a discounted rate of return of 24.8% and a discounted payback period of 3.0 years. The fixed capital investment is estimated at $9,900,000 and the annual operating cost is $38,300,000/yr. A summary of all major pieces of equipment, operating costs, and other relevant economic and process information can be found in the report. 
+In response to our assignment to design and optimize a new allyl chloride facility, attached is a report that details our study on the production of 2,2000 ton per year of 99.9 wt% allyl chloride via the high temperature chlorination of propylene. Based on the economic and operational constraints provided in the assignment, the process has a net present value (NPV) of $9,300,000, a discounted rate of return of 19.8% and a discounted payback period of 3.8 years. The fixed capital investment is estimated at $10,000,000 and the annual operating cost is $38,300,000/yr. A summary of all major pieces of equipment, operating costs, and other relevant economic and process information can be found in the report. 
 
 
 # Title Page
@@ -24,7 +24,7 @@ In response to the company's goal of expanding the allyl chloride production, we
  
 We referred to the company’s existing allyl chloride facility as a guideline in design and made minor changes to accommodate the new production objective and certain economic circumstances that differ from those revolving the design of the old plant, the raw material cost, for example. The simulation software Aspen was used to generate and/or verify decisions on adjustments to stream flow rates, equipment specifications, etc. Several iterations of simulations and optimization were performed. Changes made to the existing design were mostly focused on equipment that involve large utility costs, such as high-power compressors and high-duty heat exchangers.
 
-The final design of the facility’s estimated grassroots cost is $9,900,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using economic constraints provided by the assignment memo: 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) is estimated to be $9,100,000, with a discounted rate of return at 24.8% and a payback period of 3.0 years. 
+The final design of the facility’s estimated grassroots cost is $10,000,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using economic constraints provided by the assignment memo: 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) is estimated to be $9,300,000, with a discounted rate of return at 24.8% and a payback period of 3.8 years. 
 
 
 
