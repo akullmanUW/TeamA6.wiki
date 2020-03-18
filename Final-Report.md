@@ -64,22 +64,22 @@ First, the two-phase stream 4 from the reactor section enters V-601, an allyl ch
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Towers.PNG)
 
-Several vessels exist in the plant, both as reflux drums in the towers and as storage and mixing containers. These are crucial to maintaining control of phases through the process.  
+Several vessels exist in the plant, as a phase separator mentioned previously and as reflux drums in the towers. These are crucial to maintaining control of phases through the process.  
 <div align="center">Figure x: Vessels Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Vessels.PNG)
 
-Pumps are used in the plant to regulate pressure by accounting for pressure drop in pipes as product moves between units.
+Pumps are used in the plant to regulate pressure by accounting for pressure drop in pipes as product moves between units. They are mostly connected with the distillation columns in the plant. 
 <div align="center">Figure x: Pumps Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Pumps.PNG)
 
-Two compressors are used to modify the pressure of the propylene. The reactor does not operate at 100% efficiency, and as such, it is desirable to recover and reuse the un-reacted propylene. Propylene is provided to the process at a high pressure so it also necessary to pressurize the propylene before returning  it.
+Two compressors are used to modify the pressure of the propylene. The reactor does not operate at 100% efficiency, and as such, it is desirable to recover and reuse the un-reacted propylene. Propylene is provided to the process at a high pressure so it also necessary to pressurize the propylene before returning  it. The change in stream conditions can be seen by comparing stream 12 and 13. 
 <div align="center">Figure x: Compressor Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Compressors.PNG)
 
-Heat exchangers are used in multiple places in the process, using a variety of utilities. Of note, E-602, which is included in the reaction section, uses boiler feed water and creates low pressure steam. This can be used elsewhere in the factory, reducing the total low pressure steam requirement. All of the distillation columns use refrigerated water in their condensers and low pressure steam in their reboilers. The refrigerated water used in these towers is colder than what is commonly available from utility companies. This plant uses a heat exchanger loop detailed in the above PFD. Implementation of the loop is beyond the scope of this report.
+Heat exchangers are used in multiple places in the process, using a variety of utilities. All of the distillation columns use refrigerated water in their condensers and low pressure steam in their reboilers. The refrigerated water used in these towers is colder than what is commonly available from utility companies, so an adjusted cost is applied in CAPCOST. 
 <div align="center">Figure x: Heat Exchanger Equipment</div>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Exchangers.PNG)
