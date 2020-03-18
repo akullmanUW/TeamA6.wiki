@@ -51,7 +51,7 @@ The process flow diagram is shown in Figure X.
 
 <p>Stream tables and summaries of major equipment are shown in Tables X and Y, respectively. 
 
-<div align="center">Table x: Process Stream Table</div>
+### Table x: Process Stream Table
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_15-18.PNG)
@@ -59,37 +59,32 @@ The process flow diagram is shown in Figure X.
 The design for the reactor section remains mostly unaltered from the existing design due to the specified restraint that the reactor unit cannot be modified. The propylene feed is heated by a natural gas heater, H-601, and mixed with chlorine before being fed to the fluidized-bed reactor R-601. The reactor temperature is controlled at 511°C with a Dowtherm cooling cycle that comes with the reactor, which includes the cooler E-601 and pumps P-601 A/B. The heat of the product stream is used at the waste heat boiler E-602 to turn boiler feed water to low-pressure steam, which can be used on-site or sold. The product stream is then further cooled at E-603 using cooling water and brought to an even lower temperature at E-604 using low-temperature refrigerant. 
 
 The equipment parameters for the specified reactor section are:
-<div align="center">Figure x: Reactor Section Equipment</div>
+### Table x: Major Equipment Summary
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Reactor.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_FiredHeater.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Towers.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Vessels.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Pumps.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Compressors.PNG)
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Exchangers.PNG)
 
 After the reactor section, products enter the separation section which is defined by a series of columns and contains the remainder of the streams (4 through 18). These columns are specific to separating different components produced in the reactor, and creating the various product streams.
 
 First, the two-phase stream 4 from the reactor section enters V-601, an allyl chloride phase separator. This sends a vapor phase to the bottom of an absorption tower, T-602, and a liquid phase to a distillation column in stream 7. The top product from this distillation column is combined with the vapor from V-601 headed to the absorption tower after a HCl vaporizer. This stream is primarily HCl and propylene. The bottoms of T-601 is fed into T-603 in stream 7. This stream contains a small amount of propylene that will be seperated in T-603 as well as all of the chlorinated hydrocarbon products which will exit in stream 14 as bottoms product. The absorption tower, T-602 has an outlet HCl stream. This stream, because of its acidity adds an additional cost of disposal to the CAPCOST economic analysis. The other outlet from the absorption tower is an almost pure vapor propylene stream. This must be recycled to reduce costs, so pressure is increased and the stream is cooled by a set of condenser and heat exchanger units. Stream 14, the bottoms product of T-603 heads to a pair of distillation collumns, T-604 and T-605 for the final separation. The three resulting streams are all considered products from the plant. chloropropene is removed first as a top product from T-604. The remainder exits from the bottom in stream 16 to T-605 where Allyl chloride is the top product and the mixed chlorides exit from the bottoms in streams 17 and 18.  
 
-<div align="center">Figure x: Separation Towers Equipment</div>
-
-![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Towers.PNG)
 
 Several vessels exist in the plant, as a phase separator mentioned previously and as reflux drums in the towers. These are crucial to maintaining control of phases through the process.  
-<div align="center">Figure x: Vessels Equipment</div>
 
-![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Vessels.PNG)
 
 Pumps are used in the plant to regulate pressure by accounting for pressure drop in pipes as product moves between units. They are mostly connected with the distillation columns in the plant. 
-<div align="center">Figure x: Pumps Equipment</div>
 
-![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Pumps.PNG)
 
 Two compressors are used to modify the pressure of the propylene. The reactor does not operate at 100% efficiency, and as such, it is desirable to recover and reuse the un-reacted propylene. Propylene is provided to the process at a high pressure so it also necessary to pressurize the propylene before returning  it. The change in stream conditions can be seen by comparing stream 12 and 13. 
 <div align="center">Figure x: Compressor Equipment</div>
 
-![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Compressors.PNG)
-
 Heat exchangers are used in multiple places in the process, using a variety of utilities. All of the distillation columns use refrigerated water in their condensers and low pressure steam in their reboilers. The refrigerated water used in these towers is colder than what is commonly available from utility companies, so an adjusted cost is applied in CAPCOST. 
-<div align="center">Figure x: Heat Exchanger Equipment</div>
 
-![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Exchangers.PNG)
  
 Equipment, including the predetermined reactor section, was entered into CAPCOST to determine price and utility of the equipment. CEPCI 397 was used for all CAPCOST analysis. 
 
