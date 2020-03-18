@@ -48,9 +48,7 @@ Major inlets into the process are propylene, chlorine, and deionized water. The 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_15-18.PNG)
 
-The following lists detail the equipment that is used in this plant.
-
-The reactor section involves streams 1 through 4. As mentioned, the design for this section is fixed. Propylene is heated by a natural gas heater and mixed with chlorine before being fed to a fluidized-bed type reactor. The reactor is cooled with a cooling water heat exchanger and pump loop while products exit and are cooled by a waste heat boiler and another heat exchanger. The waste heat boiler uses boiler feed water and creates low pressure steam, which is used in other areas of the plant. 
+The design for the reactor section remains mostly unaltered from the existing design due to the specified restraint that the reactor unit cannot be modified. The propylene feed is heated by a natural gas heater, H-601, and mixed with chlorine before being fed to the fluidized-bed reactor R-601. The reactor temperature is controlled at 511°C with a Dowtherm cooling cycle that comes with the reactor, which includes the cooler E-601 and pumps P-601 A/B. The heat of the product stream is used at the waste heat boiler E-602 to turn boiler feed water to low-pressure steam, which can be used on-site or sold. The product stream is then further cooled at E-603 using cooling water and brought to an even lower temperature at E-604 using low-temperature refrigerant. 
 
 The equipment parameters for the specified reactor section are:
 <div align="center">Figure x: Reactor Section Equipment</div>
