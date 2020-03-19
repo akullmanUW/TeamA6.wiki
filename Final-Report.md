@@ -88,6 +88,7 @@ All major pieces of equipment listed in the above Table were entered into CAPCOS
 
 With the costs of all major equipment, utilities and materials estimated and numerous economic parameters specified in the assignment memo, we used the CAPCOST spreadsheet to generate an estimation on the annual revenue and cost of manufacturing and the discounted cash flow diagram, as shown in Table x and Figure x below. To summarize, the process has a fixed capital investment of $10,000,000, an annual revenue of $42,100,000, and an annual COMd of $38,300,000. The NPV of the project is $9,300,000 with a discounted rate of return of 19.8% and a payback period of 3.8 years. 
 <br>
+<br>
 
 **Table x: COMd estimation in CAPCOST**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_CAPCOST_Economic_Parameters.PNG)
