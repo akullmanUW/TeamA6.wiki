@@ -124,11 +124,15 @@ It is worth noting that the price of propylene has seen fluctuations over the pa
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/CostOL_final.png)
 
 2. Heat Duty Optimization by Manipulating T-601 Operating Pressure
+
+**Figure A1: Tower T-601 Optimization**
 ![T-601 Optimization](https://user-images.githubusercontent.com/59639743/77019748-c4de1900-693e-11ea-8d66-4c39409339f6.JPG)
 
 A parametric optimization around the HCl column T-601 revealed that the utility requirements for its condenser and reboiler could not be lowered by changing the operating pressure of the column. The base case of 1.5 bar allows for the lowest condenser and reboiler duty, and any pressure outside of the range 1.5 - 2.1 bar requires the installation of an additional pump to prevent cases of higher downstream pressure.
 
 3. Condenser Heat Duty Optimization by Manipulating E-604 Operating Pressure
+
+**Figure A2: Heat Exchanger E-604 Optimization**
 ![E-604 Optimization](https://user-images.githubusercontent.com/59639743/77034956-89f0db00-6968-11ea-9850-9e91ebb76156.JPG)
 
 In the original design, crude allyl chloride is fed to the absorber section at 2.09 bar, which is then cooled by the condenser E-604. By lowering the operating pressure of E-604 to 1.5 bar, the heat duty lowers, which reduces the amount of refrigerant required to cool the crude allyl chloride to -50 °C. The pressure is not lowered beyond 1.5 bar in order to prevent downstream pressures from being larger than those upstream, as this would require adding a pump to the process.
