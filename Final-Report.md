@@ -132,6 +132,7 @@ It is worth noting that the price of propylene has seen fluctuations over the pa
 <div align="center"> Figure A.1: Tower T-601 Optimization </div>
 <br>
 A parametric optimization around the HCl column T-601 revealed that the utility requirements for its condenser and reboiler could not be lowered by changing the operating pressure of the column. The base case of 1.5 bar allows for the lowest condenser and reboiler duty, and any pressure outside of the range 1.5 - 2.1 bar requires the installation of an additional pump to prevent cases of higher downstream pressure.
+
 <br>
 
 3. Condenser Heat Duty Optimization by Manipulating E-604 Operating Pressure
