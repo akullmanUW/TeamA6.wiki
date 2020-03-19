@@ -74,19 +74,19 @@ First, the two-phase stream 4 from the reactor section enters V-601, an allyl ch
 Each separation tower comes with a reflux drum that serves to maintain control of phases and flowrates through the process. All pumps in the process save for the Dowtherm pump serve only to overcome pressure loss in the piping and move streams along to the next unit, therefore do not have high operating pressure or power requirement. The majority of heat exchangers operate at moderate pressure and low/moderately high temperature and thus do not have strict requirements on material outside of consideration for corrosion.
 
 
-
-<div align="center">Figure x: Compressor Equipment</div>
-
-
  
-Equipment, including the predetermined reactor section, was entered into CAPCOST to determine price and utility of the equipment. CEPCI 397 was used for all CAPCOST analysis. 
+All major pieces of equipment listed in the above Table were entered into CAPCOST to determine a bare module cost, an estimated grassroots cost, and an estimated annual utilities cost. CEPCI 397 was used for all CAPCOST analysis. 
 
-Raw materials were entered and costed using values available in the class textbook. 
-<div align="center">Table x: Material costs tabulated in CAPCOST</div>
+Raw materials and products were priced using information from the assignment memo and the class textbook, Analysis, Synthesis and Design of Chemical Processes by Richard Turton, 4th Edition, and entered into CAPCOST. 
+
+<br>
+**Table x: Material costs tabulated in CAPCOST**
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/materials_final.png)
 Equipment cost and their corresponding utilities are summarized in the table below. 
-<div align="center">Table x: Equipment cost manufacturing and utility costs</div>
+
+<br>
+**Table x: Equipment cost manufacturing and utility costs**
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Equipment_utilities_final.png)
 
