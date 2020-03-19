@@ -80,14 +80,14 @@ All major pieces of equipment listed in the above Table were entered into CAPCOS
 Raw materials and products were priced using information from the assignment memo and the class textbook, Analysis, Synthesis and Design of Chemical Processes by Richard Turton, 4th Edition, and entered into CAPCOST. 
 
 <br>
-**Table x: Material Pricing in CAPCOST**
 
+**Table x: Material Pricing in CAPCOST**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/materials_final.png)
 Equipment cost and their corresponding utilities are summarized in the table below. 
 
 <br>
-**Table x: Equipment Grassroots Costs and Annual Utility Costs**
 
+**Table x: Equipment Grassroots Costs and Annual Utility Costs**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Equipment_utilities_final.png)
 
 Economic analysis using the parameters provided in the problem resulted in the following cash flow diagram.
