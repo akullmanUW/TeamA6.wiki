@@ -140,6 +140,3 @@ A parametric optimization around the HCl column T-601 revealed that the utility 
 <div align="center"> Figure A.1: Heat Exchanger E-604 Optimization </div>
 <br>
 In the original design, crude allyl chloride is fed to the absorber section at 2.09 bar, which is then cooled by the condenser E-604. By lowering the operating pressure of E-604 to 1.5 bar, the heat duty lowers, which reduces the amount of refrigerant required to cool the crude allyl chloride to -50 °C. The pressure is not lowered beyond 1.5 bar in order to prevent downstream pressures from being larger than those upstream, as this would require adding a pump to the process.
-
-# Equations
-Equations may be used in different parts of a report, as needed. The proper format for equations is as follows. Equations are usually centered. All equations are numbered serially, with the equation number, usually right-justified. Only the number appears, either in parenthesis or in brackets. Just as with figures and tables, equations should be cited by number. Similarly, Equation # is a proper name and should be capitalized. It is not usual to refer to an equation by number before it appears.
