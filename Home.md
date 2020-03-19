@@ -1,1 +1,1 @@
-Welcome to the TeamA6 wiki!
+See the numbered sections for the final report.
