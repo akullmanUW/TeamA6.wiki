@@ -8,7 +8,7 @@ TO: Chad Curtis, VP Engineering <br>
 Jack Rumpt, Senior Process Engineer <br>
 <p>ATTACHMENTS: Report “Design and Optimization of a New 20,000-Metric-Tons-per-Year Facility to Produce Allyl Chloride at La Nueva Cantina, Mexico” <br>
 
-In response to our assignment to design and optimize a new allyl chloride facility, attached is a report that details our study on the production of 2,2000 ton per year of 99.9 wt% allyl chloride via the high-temperature chlorination of propylene. Based on the economic and operational constraints provided in the assignment, the process has a net present value (NPV) of $9,300,000, a discounted rate of return of 19.8% and a discounted payback period of 3.8 years. The fixed capital investment is estimated at $10,000,000 and the annual operating cost is $38,300,000/yr. A summary of all major pieces of equipment, operating costs, and other relevant economic and process information can be found in the report. 
+In response to our assignment to design and optimize a new allyl chloride facility, attached is a report that details our study on the production of 20,000 ton per year of 99.9 wt% allyl chloride via the high-temperature chlorination of propylene. Based on the economic and operational constraints provided in the assignment, the process has a net present value (NPV) of $9,300,000, a discounted rate of return of 19.8% and a discounted payback period of 3.8 years. The fixed capital investment is estimated at $10,000,000 and the annual operating cost is $38,300,000/yr. A summary of all major pieces of equipment, operating costs, and other relevant economic and process information can be found in the report. 
 
 
 # Title Page
@@ -22,7 +22,7 @@ Due 3/19/2020
 
 In response to the company's goal of expanding the allyl chloride production, we are tasked with designing and optimizing a new, 20,000-metric-ton-per-year allyl chloride production facility in La Nueva Cantina, Mexico. The facility uses the synthesis reaction of propylene and chlorine in a high temperature fluidized-bed reactor to produce allyl chloride and small amounts of other chloride by-products.
  
-We referred to the company’s existing allyl chloride facility as a guideline in design and made minor changes to accommodate the new production objective and certain economic circumstances that differ from those revolving the design of the old plant, the raw material cost, for example. The simulation software Aspen was used to generate and/or verify decisions on adjustments to stream flow rates, equipment specifications, etc. Several iterations of simulations and optimization were performed. Changes made to the existing design were mostly focused on equipment that involve large utility costs, such as high-power compressors and high-duty heat exchangers.
+We referred to the company’s existing allyl chloride facility as a guideline in design and made minor changes to accommodate the new production objective and certain economic circumstances that differ from those revolving the design of the old plant, the raw material cost, for example. The simulation software Aspen was used to generate and/or verify decisions on adjustments to stream flow rates, equipment specifications, etc. Several iterations of simulations and optimization were performed on the process. Changes made to the existing design were mostly focused on equipment that involve large utility costs, such as high-power compressors and high-duty heat exchangers.
 
 The final design of the facility’s fixed capital investment is approximated at $10,000,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using economic constraints provided by the assignment memo: 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) is estimated to be $9,300,000, with a discounted rate of return at 19.8% and a payback period of 3.8 years. 
 
@@ -38,10 +38,10 @@ This design was entered into the CAPCOST spreadsheet where utilities, cost of ma
 
 # Results
 
-The process flow diagram is shown in Figure X. 
+The process flow diagram is shown in Figure 1. 
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
-<div align="center"> Figure x: PFD of the Allyl Chloride Production Facility </div>
+<div align="center"> Figure 1: PFD of the Allyl Chloride Production Facility </div>
 <br>
 <p>Propylene feed is heated by a natural gas heater, H-601, and mixed with chlorine before being fed to the fluidized-bed reactor R-601. The reactor temperature is controlled at 511°C with a Dowtherm cooling cycle that comes paired with the reactor, which includes the cooler E-601 and pumps P-601 A/B. The reactor must be run at high temperature in order for the formation of allyl chloride to dominate. The heat of the product stream is used at the waste heat boiler E-602 to turn boiler feed water to low-pressure steam, which can be used on-site or sold. The product stream is then further cooled at the secondary product cooler, E-603, using cooling water to 50 °C and brought to an even lower temperature of -50°C at the separation-prep cooler, E-604, using low-temperature propylene refrigerant. 
 
@@ -49,15 +49,15 @@ The process flow diagram is shown in Figure X.
 
 <p>The bottoms product of T-603 is fed to the chloropropene tower T-604 where chloropropene is taken off in the overhead stream as a by-product. The bottoms stream from T-604 is fed to the allyl chloride tower, T-605; the overhead product of T-605 is highly purified (99.9% by mole) allyl chloride at 55°C which is sent to storage. The bottoms product of T-605 is another by-product stream containing several types of dichloropropene, categorized as mixed chlorides.
 
-<p>Stream tables and summaries of major equipment are shown in Tables X and Y, respectively. 
+<p>Stream tables and summaries of major equipment are shown in Tables 1 and 2, respectively. 
 
-**Table x: Process Stream Table**
+**Table 1: Process Stream Table**
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_1-14.png)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Streams_15-18.PNG)
 <br>
 
-**Table x: Major Equipment Summary**
+**Table 2: Major Equipment Summary**
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Reactor.PNG)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_FiredHeater.PNG)
@@ -67,7 +67,7 @@ The process flow diagram is shown in Figure X.
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Compressors.PNG)
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_Equipment_Exchangers.PNG)
 
-(After the reactor section, products enter the separation section which is defined by a series of columns and contains the remainder of the streams (4 through 18). These columns are specific to separating different components produced in the reactor, and creating the various product streams.
+After the reactor section, products enter the separation section which is defined by a series of columns and contains the remainder of the streams (4 through 18). These columns are specific to separating different components produced in the reactor, and creating the various product streams.
 
 First, the two-phase stream 4 from the reactor section enters V-601, an allyl chloride phase separator. This sends a vapor phase to the bottom of an absorption tower, T-602, and a liquid phase to a distillation column in stream 7. The top product from this distillation column is combined with the vapor from V-601 headed to the absorption tower after a HCl vaporizer. This stream is primarily HCl and propylene. The bottoms of T-601 is fed into T-603 in stream 7. This stream contains a small amount of propylene that will be seperated in T-603 as well as all of the chlorinated hydrocarbon products which will exit in stream 14 as bottoms product. The absorption tower, T-602 has an outlet HCl stream. This stream, because of its acidity adds an additional cost of disposal to the CAPCOST economic analysis. The other outlet from the absorption tower is an almost pure vapor propylene stream. This must be recycled to reduce costs, so pressure is increased and the stream is cooled by a set of condenser and heat exchanger units. Stream 14, the bottoms product of T-603 heads to a pair of distillation collumns, T-604 and T-605 for the final separation. The three resulting streams are all considered products from the plant. chloropropene is removed first as a top product from T-604. The remainder exits from the bottom in stream 16 to T-605 where Allyl chloride is the top product and the mixed chlorides exit from the bottoms in streams 17 and 18.)
 
@@ -77,11 +77,11 @@ Each separation tower comes with a reflux drum that serves to maintain control o
 All major pieces of equipment listed in the above Table were entered into CAPCOST to determine a bare module cost, an estimated grassroots cost, and an estimated annual utilities cost. CEPCI 397 was used for all CAPCOST analysis. Raw materials and products were priced using information from the assignment memo and the class textbook, Analysis, Synthesis and Design of Chemical Processes by Richard Turton, 4th Edition, and entered into CAPCOST. Details can be found in Table x and x below.
 <br>
 
-**Table x: Equipment Grassroots Costs and Annual Utility Costs**
+**Table 3: Equipment Grassroots Costs and Annual Utility Costs**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Equipment_utilities_final.png)
 <br>
 
-**Table x: Material Pricing in CAPCOST**
+**Table 4: Material Pricing in CAPCOST**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/materials_final.png)
 <br>
 <br>
@@ -90,13 +90,13 @@ With the costs of all major equipment, utilities and materials estimated and num
 <br>
 <br>
 
-**Table x: COMd estimation in CAPCOST**
+**Table 5: COMd estimation in CAPCOST**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_CAPCOST_Economic_Parameters.PNG)
 <br>
 <br>
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_CAPCOST_Discounted_CFD.PNG)
-<div align="center"> Figure x: Discounted Cash Flow Diagram of the Allyl Chloride Facility </div>
+<div align="center"> Figure 2: Discounted Cash Flow Diagram of the Allyl Chloride Facility </div>
 
 
 # Discussion
