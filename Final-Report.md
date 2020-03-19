@@ -135,7 +135,7 @@ Sometimes, especially for longer reports, specialized additional sections are in
 A parametric optimization around the HCl column T-601 revealed that the utility requirements for its condenser and reboiler could not be lowered by changing the operating pressure of the column. The base case of 1.5 bar allows for the lowest condenser and reboiler duty, and any pressure outside of the range 1.5 - 2.1 bar requires the installation of an additional pump to prevent cases of higher downstream pressure.
 
 3. Condenser Heat Duty Optimization by Manipulating E-604 Operating Pressure
-![E-604 Optimization](https://user-images.githubusercontent.com/59639743/77034098-58771000-6966-11ea-9018-6a3ef5b216f2.JPG)
+![E-604 Optimization](https://user-images.githubusercontent.com/59639743/77034956-89f0db00-6968-11ea-9850-9e91ebb76156.JPG)
 
 In the original design, crude allyl chloride is fed to the absorber section at 2.09 bar, which is then cooled by the condenser E-604. By lowering the operating pressure of E-604 to 1.5 bar, the heat duty lowers, which reduces the amount of refrigerant required to cool the crude allyl chloride to -50 °C. The pressure is not lowered beyond 1.5 bar in order to prevent downstream pressures from being larger than those upstream, as this would require adding a pump to the process.
 
