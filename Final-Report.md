@@ -101,33 +101,22 @@ With the costs of all major equipment, utilities and materials estimated and num
 
 # Discussion
 
-Now you go into more detail. This section is for the reader who still wants more information and is willing to read still further. Here you discuss the reasons for making choices and the reasons for discarding alternatives. This is where you discuss any optimization that was done. You might also discuss nonroutine or unique computational aspects.
-
-The reactor section of this processing plant was specified by parameters given in project 1 of appendix C from the textbook. This project is closely linked to ours in that it is regarding the same company’s production of allyl chloride, but instead focuses on increasing production from the reactor. The reactor section was modeled in ASPEN using a regular heat exchanger for the fired heater and a plug flow reactor for the reaction unit. This gave us appreciably similar production from the reactor and corresponding units. 
+According to the assignment, due to the lack of kinetics data, the reactor unit was not to be modified in our design. There was also no exact match for the reactor unit in the simulation of Aspen. We worked around this issue by modeling the unit as a plugged-flow reactor which returned appreciably similar results to the real reactor unit, such that we felt confident in proceeding. One discovery of note is that the reactor is designed to convert all chlorine fed which causes the simulation software gives a warning when it finds a lack of reactants at certain parts within the reactor: this occurrence should not, and in fact, did not hamper the accurate convergence of the simulation. The reactor is also sufficiently large that somewhat higher flowrates to it would not hamper the total conversion of chlorine.
 
 The design of the process surrounding T-601, T-602, and T-603 (The absorber section) remains consistent with the design of the original plant. One attempt to optimize this section involved increasing and decreasing the operating pressure of column T-601 in order to reduce the duties of the column's condenser (E-606) and reboiler (E-605), but it was found that the original operating pressure of 1.5 bar yielded the lowest duties for both the condenser and reboiler. Another means of optimization involves reducing the amount of refrigerant required, which could be accomplished by reducing the operating pressure of the crude allyl chloride heat exchanger (E-604) from 2.09 bar to 1.5 bar. While this does reduce the duty by almost 200 MJ/hr, The savings in utilities amount to only $24,000 annually, or a 0.2% reduction in annual utility costs. In order to successfully simulate this process using Aspen Plus, the absorber T-602 needed to be modeled differently. In the actual process, deionized water from the top of the absorber will be able to remove the HCl from the feed stream, but in the simulation, the designated absorber block fails to remove any HCl from the feed. Some alternatives were investigated, such as adding a salt to the feed, but this required unrealistic quantities of salt and it removed almost half of the propylene from the feed as well. To properly simulate the removal of HCl, a separator block was used in place of the absorber block. The vessel used after the absorber (V-603 A/B) was also modeled using a separator block due to complications involved with modeling a vessel filled with activated carbon.
 
 The final separation section concerns two tray distillation columns. These are meant to create three product streams, streams 15, 17, and 18. Streams 15 and 18 are chloropropene by-product and mixed chloride products respectively. These are both the result of side reactions occurring in the reactor section. Fortunately, we can sell these products per the specifications given in the problem statement table C.7. This helps offset some of the material purchasing costs. Stream 17 is the desired allyl chloride product and must be separated from the mixed chloride products. Allyl chloride is the light key component, so it exits from the top of the second distillation column. Computationally, the design of these towers was assisted heavily by ASPEN. A level one tower was used first to determine appropriate column heights and reflux ratios. The final simulation used level two towers specified in the results section. 
 
-# Conclusions
+# Conclusions & Recommendations
 
-Nothing new is presented in this section. You should reiterate your important conclusions, which may have already been stated in the abstract, the executive summary, and/or the letter of transmittal. Usually these will involve dollars and process modifications. Be concise and clear; avoid lengthy paragraphs. Once again, remember the bottom line!
+Overall, the existing design proved adequate - stream flow rates had to be increased in order to scale up the production to reach the company's goals, and adjustments to operating pressures were made to a few separation towers and heat exchangers, but no major modifications or replacements were necessary. The designed facility produces 22,000 tons/yr of allyl chloride on an 8300 hr/yr basis, with a fixed capital investment of $10,000,000, annual operating cost of $38,300,000 and annual revenue of $42,100,000. The project has an NPV of $9,300,000 based on the company's 10% internal hurdle rate, a discounted rate of return of 19.8% and a payback period of 3.8 years. 
 
-# Recommendations
-
-We would recommend an analysis on the reactor section. One of the largest costs is the fired heater, which itself has a grass roots cost of 1.75 million dollars and annual utilities cost of almost 750 thousand dollars. Additionally, the reactor itself is expensive. Different reactor types and configuration should be looked into along with how CAPCOST is used to cost the reactor. It is approximated here as a heat exchanger which could be wildly inaccurate. 
-
-The compressors are rather expensive and an alternative pressurizing process or utilization of propylene at lower pressures should be investigated.  
-
-Running the simulations with different thermodynamic methods would be interesting. Chlorine is a halogen and is known to complicate calculations in certain methods. SRK might not be the most suitable method, or at least not for every unit.
+It is worth noting that the price of propylene has seen fluctuations over the past years and risen considerably while the selling price of allyl chloride did not increase notably. Such changes in material prices could negatively impact the plant's profitability. Additionally, even though we have chosen corrosion-resistant materials for any equipment that comes into contact with hydrogen chloride in our design, there is still the possibility of damage to equipment and piping, and there may be additional costs associated with maintenance.
 
 # References
 
 1. Turton, R. (2012). Analysis, synthesis, and design of chemical processes (4th ed., Prentice-Hall international series in the physical and chemical engineering sciences). Upper Saddle River, NJ: Prentice Hall.
 
-# Other Sections (Environmental Concerns)
-
-Sometimes, especially for longer reports, specialized additional sections are included, such as: Safety, Assumptions, Environmental Concerns, Risks, etc. The author should check with the prospective users of the document to determine the appropriate additional sections and what these sections should include.
 
 # Appendix
 
