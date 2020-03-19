@@ -8,7 +8,7 @@ TO: Chad Curtis, VP Engineering <br>
 Jack Rumpt, Senior Process Engineer <br>
 <p>ATTACHMENTS: Report “Design and Optimization of a New 20,000-Metric-Tons-per-Year Facility to Produce Allyl Chloride at La Nueva Cantina, Mexico” <br>
 
-In response to our assignment to design and optimize a new allyl chloride facility, attached is a report that details our study on the production of 2,2000 ton per year of 99.9 wt% allyl chloride via the high temperature chlorination of propylene. Based on the economic and operational constraints provided in the assignment, the process has a net present value (NPV) of $9,300,000, a discounted rate of return of 19.8% and a discounted payback period of 3.8 years. The fixed capital investment is estimated at $10,000,000 and the annual operating cost is $38,300,000/yr. A summary of all major pieces of equipment, operating costs, and other relevant economic and process information can be found in the report. 
+In response to our assignment to design and optimize a new allyl chloride facility, attached is a report that details our study on the production of 2,2000 ton per year of 99.9 wt% allyl chloride via the high-temperature chlorination of propylene. Based on the economic and operational constraints provided in the assignment, the process has a net present value (NPV) of $9,300,000, a discounted rate of return of 19.8% and a discounted payback period of 3.8 years. The fixed capital investment is estimated at $10,000,000 and the annual operating cost is $38,300,000/yr. A summary of all major pieces of equipment, operating costs, and other relevant economic and process information can be found in the report. 
 
 
 # Title Page
@@ -24,7 +24,7 @@ In response to the company's goal of expanding the allyl chloride production, we
  
 We referred to the company’s existing allyl chloride facility as a guideline in design and made minor changes to accommodate the new production objective and certain economic circumstances that differ from those revolving the design of the old plant, the raw material cost, for example. The simulation software Aspen was used to generate and/or verify decisions on adjustments to stream flow rates, equipment specifications, etc. Several iterations of simulations and optimization were performed. Changes made to the existing design were mostly focused on equipment that involve large utility costs, such as high-power compressors and high-duty heat exchangers.
 
-The final design of the facility’s estimated grassroots cost is $10,000,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using economic constraints provided by the assignment memo: 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) is estimated to be $9,300,000, with a discounted rate of return at 19.8% and a payback period of 3.8 years. 
+The final design of the facility’s fixed capital investment is approximated at $10,000,000, with an estimated yearly revenue of $42,100,000 and operating cost of $38,300,000. Using economic constraints provided by the assignment memo: 10% internal hurdle rate, 15% taxation rate, 2-year construction period, 15-year facility life and a 7-year MACRS depreciation schedule, the project’s net present value (NPV) is estimated to be $9,300,000, with a discounted rate of return at 19.8% and a payback period of 3.8 years. 
 
 
 
@@ -72,28 +72,32 @@ The process flow diagram is shown in Figure X.
 First, the two-phase stream 4 from the reactor section enters V-601, an allyl chloride phase separator. This sends a vapor phase to the bottom of an absorption tower, T-602, and a liquid phase to a distillation column in stream 7. The top product from this distillation column is combined with the vapor from V-601 headed to the absorption tower after a HCl vaporizer. This stream is primarily HCl and propylene. The bottoms of T-601 is fed into T-603 in stream 7. This stream contains a small amount of propylene that will be seperated in T-603 as well as all of the chlorinated hydrocarbon products which will exit in stream 14 as bottoms product. The absorption tower, T-602 has an outlet HCl stream. This stream, because of its acidity adds an additional cost of disposal to the CAPCOST economic analysis. The other outlet from the absorption tower is an almost pure vapor propylene stream. This must be recycled to reduce costs, so pressure is increased and the stream is cooled by a set of condenser and heat exchanger units. Stream 14, the bottoms product of T-603 heads to a pair of distillation collumns, T-604 and T-605 for the final separation. The three resulting streams are all considered products from the plant. chloropropene is removed first as a top product from T-604. The remainder exits from the bottom in stream 16 to T-605 where Allyl chloride is the top product and the mixed chlorides exit from the bottoms in streams 17 and 18.)
 
 Each separation tower comes with a reflux drum that serves to maintain control of phases and flowrates through the process. All pumps in the process save for the Dowtherm pump serve only to overcome pressure loss in the piping and move streams along to the next unit, therefore do not have high operating pressure or power requirement. The majority of heat exchangers operate at moderate pressure and low/moderately high temperature and thus do not have strict requirements on material outside of consideration for corrosion.
-
-
- 
-All major pieces of equipment listed in the above Table were entered into CAPCOST to determine a bare module cost, an estimated grassroots cost, and an estimated annual utilities cost. CEPCI 397 was used for all CAPCOST analysis. 
-
-Raw materials and products were priced using information from the assignment memo and the class textbook, Analysis, Synthesis and Design of Chemical Processes by Richard Turton, 4th Edition, and entered into CAPCOST. 
-
 <br>
 
-**Table x: Material Pricing in CAPCOST**
-![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/materials_final.png)
+All major pieces of equipment listed in the above Table were entered into CAPCOST to determine a bare module cost, an estimated grassroots cost, and an estimated annual utilities cost. CEPCI 397 was used for all CAPCOST analysis. Raw materials and products were priced using information from the assignment memo and the class textbook, Analysis, Synthesis and Design of Chemical Processes by Richard Turton, 4th Edition, and entered into CAPCOST. Details can be found in Table x and x below.
 <br>
 
 **Table x: Equipment Grassroots Costs and Annual Utility Costs**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Equipment_utilities_final.png)
 <br>
 
-**Table x: Economic Parameters used in CAPCOST**
+**Table x: Material Pricing in CAPCOST**
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/materials_final.png)
+<br>
+<br>
+
+With the costs of all major equipment, utilities and materials estimated and numerous economic parameters specified in the assignment memo, we used the CAPCOST spreadsheet to generate an estimation on the annual revenue and cost of manufacturing and the discounted cash flow diagram, as shown in Table x and Figure x below. To summarize, the process has a fixed capital investment of $10,000,000, an annual revenue of $42,100,000, and an annual COMd of $38,300,000. The NPV of the project is $9,300,000 with a discounted rate of return of 19.8% and a payback period of 3.8 years. 
+<br>
+
+**Table x: COMd estimation in CAPCOST**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_CAPCOST_Economic_Parameters.PNG)
 <br>
+<br>
+
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_CAPCOST_Discounted_CFD.PNG)
 <div align="center"> Figure x: Discounted Cash Flow Diagram of the Allyl Chloride Facility </div>
+
+
 # Discussion
 
 Now you go into more detail. This section is for the reader who still wants more information and is willing to read still further. Here you discuss the reasons for making choices and the reasons for discarding alternatives. This is where you discuss any optimization that was done. You might also discuss nonroutine or unique computational aspects.
