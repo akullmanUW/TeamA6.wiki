@@ -41,7 +41,7 @@ This design was entered into the CAPCOST spreadsheet where utilities, cost of ma
 The process flow diagram is shown in Figure X. 
 
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Labeled_PFD_Image_Final.PNG)
-<div align="center"> Figure x: PFD of the Allyl Chloride Production Facility** </div>
+<div align="center"> Figure x: PFD of the Allyl Chloride Production Facility </div>
 <br>
 <p>Propylene feed is heated by a natural gas heater, H-601, and mixed with chlorine before being fed to the fluidized-bed reactor R-601. The reactor temperature is controlled at 511°C with a Dowtherm cooling cycle that comes paired with the reactor, which includes the cooler E-601 and pumps P-601 A/B. The reactor must be run at high temperature in order for the formation of allyl chloride to dominate. The heat of the product stream is used at the waste heat boiler E-602 to turn boiler feed water to low-pressure steam, which can be used on-site or sold. The product stream is then further cooled at the secondary product cooler, E-603, using cooling water to 50 °C and brought to an even lower temperature of -50°C at the separation-prep cooler, E-604, using low-temperature propylene refrigerant. 
 
@@ -83,19 +83,17 @@ Raw materials and products were priced using information from the assignment mem
 
 **Table x: Material Pricing in CAPCOST**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/materials_final.png)
-
-
-
-
 <br>
 
 **Table x: Equipment Grassroots Costs and Annual Utility Costs**
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Equipment_utilities_final.png)
+<br>
 
-Economic analysis using the parameters provided in the problem resulted in the following cash flow diagram.
-![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/cfd_temp.png)
-
-
+**Table x: Economic Parameters used in CAPCOST**
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_CAPCOST_Economic_Parameters.PNG)
+<br>
+![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_CAPCOST_Discounted_CFD.PNG)
+<div align="center"> Figure x: Discounted Cash Flow Diagram of the Allyl Chloride Facility </div>
 # Discussion
 
 Now you go into more detail. This section is for the reader who still wants more information and is willing to read still further. Here you discuss the reasons for making choices and the reasons for discarding alternatives. This is where you discuss any optimization that was done. You might also discuss nonroutine or unique computational aspects.
