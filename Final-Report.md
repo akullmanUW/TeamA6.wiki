@@ -91,6 +91,7 @@ With the costs of all major equipment, utilities and materials estimated and num
 <br>
 
 **Table 5: COMd estimation in CAPCOST**
+<br>
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/Final_CAPCOST_Economic_Parameters.PNG)
 <br>
 <br>
@@ -119,22 +120,25 @@ It is worth noting that the price of propylene has seen fluctuations over the pa
 
 
 # Appendix
-
 1. Operating labor cost
+<br>
+
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/CostOL_final.png)
 
+<br>
 2. Heat Duty Optimization by Manipulating T-601 Operating Pressure
 
-**Figure A1: Tower T-601 Optimization**
 ![T-601 Optimization](https://user-images.githubusercontent.com/59639743/77019748-c4de1900-693e-11ea-8d66-4c39409339f6.JPG)
-
+<div align="center"> Figure A.1: Tower T-601 Optimization </div>
+<br>
 A parametric optimization around the HCl column T-601 revealed that the utility requirements for its condenser and reboiler could not be lowered by changing the operating pressure of the column. The base case of 1.5 bar allows for the lowest condenser and reboiler duty, and any pressure outside of the range 1.5 - 2.1 bar requires the installation of an additional pump to prevent cases of higher downstream pressure.
+<br>
 
 3. Condenser Heat Duty Optimization by Manipulating E-604 Operating Pressure
 
-**Figure A2: Heat Exchanger E-604 Optimization**
 ![E-604 Optimization](https://user-images.githubusercontent.com/59639743/77034956-89f0db00-6968-11ea-9850-9e91ebb76156.JPG)
-
+<div align="center"> Figure A.1: Heat Exchanger E-604 Optimization </div>
+<br>
 In the original design, crude allyl chloride is fed to the absorber section at 2.09 bar, which is then cooled by the condenser E-604. By lowering the operating pressure of E-604 to 1.5 bar, the heat duty lowers, which reduces the amount of refrigerant required to cool the crude allyl chloride to -50 °C. The pressure is not lowered beyond 1.5 bar in order to prevent downstream pressures from being larger than those upstream, as this would require adding a pump to the process.
 
 This section contains your detailed calculations, computer programs, etc. A specific Table of Contents for the appendix is essential so the reader can easily find a particular calculation. Therefore, pages in the appendix must also be numbered. This numbering may be continuous with the main report, or you may start over. You may also choose to start numbering over for each appendix. If you do the latter, be sure to use a letter indicating the appendix in which the page is contained (e.g., page B-5 means page 5 of Appendix B). Include a copy of the full Aspen report (including the flowsheet) for your final case at the end.
