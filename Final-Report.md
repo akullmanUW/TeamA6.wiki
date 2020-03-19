@@ -129,6 +129,13 @@ Sometimes, especially for longer reports, specialized additional sections are in
 1. Operating labor cost
 ![](https://github.com/akullmanUW/TeamA6/blob/master/Final%20Aspen%20and%20Visio%20Files/CostOL_final.png)
 
+2. Heat Duty Optimization by Manipulating T-601 Operating Pressure
+![T-601 Optimization](https://user-images.githubusercontent.com/59639743/77019748-c4de1900-693e-11ea-8d66-4c39409339f6.JPG)
+
+A parametric optimization around the HCl column T-601 revealed that the utility requirements for its condenser and reboiler could not be lowered by changing the operating pressure of the column. The base case of 1.5 bar allows for the lowest condenser and reboiler duty, and any pressure outside of the range 1.5 - 2.1 bar requires the installation of an additional pump to prevent cases of higher downstream pressure.
+
+
+
 This section contains your detailed calculations, computer programs, etc. A specific Table of Contents for the appendix is essential so the reader can easily find a particular calculation. Therefore, pages in the appendix must also be numbered. This numbering may be continuous with the main report, or you may start over. You may also choose to start numbering over for each appendix. If you do the latter, be sure to use a letter indicating the appendix in which the page is contained (e.g., page B-5 means page 5 of Appendix B). Include a copy of the full Aspen report (including the flowsheet) for your final case at the end.
 
 # Equations
